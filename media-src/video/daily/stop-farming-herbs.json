@@ -1,0 +1,138 @@
+{
+ "slug": "stop-farming-herbs", "music": "goblin-gold",
+ "date": "2026-12-25",
+ "topic": "\"Seriously, what do you want us doing for gold?\" thread",
+ "say": "Still picking herbs for gold? Look at this first. Dreamfoil is down forty-nine percent on its two week average. Gromsblood, fifty. Sungrass, fifty-nine. Now look at what went up. Arcane Crystal, up thirty-three percent. Living Essence, up fourteen. And Felcloth, up sixty-nine. Meanwhile, plain Thorium Ore held its price. Those are today's prices on one auction house. Check your own, US or EU, and see what really sells each day. It's free, at infinity sims dot org.",
+ "captions": [
+  [
+   "forty-nine percent",
+   "49%"
+  ],
+  [
+   "fifty-nine",
+   "59%"
+  ],
+  [
+   "fifty",
+   "50%"
+  ],
+  [
+   "thirty-three percent",
+   "33%"
+  ],
+  [
+   "fourteen",
+   "14%"
+  ],
+  [
+   "sixty-nine",
+   "69%"
+  ]
+ ],
+ "color": "#ffcf6b",
+ "bg": "sim",
+ "credit": "US Normal Alliance auction house, Dec 25, against the 14 day average",
+ "out": "CHECK YOUR REALM",
+ "out2": "US AND EU, FREE",
+ "hook": {
+  "img": "card:druid",
+  "say": [
+   "STILL PICKING HERBS?",
+   "LOOK AT THIS"
+  ],
+  "when": [
+   0.1,
+   "look at this"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "dreamfoil is",
+   "type": "list",
+   "head": "WHAT CRASHED",
+   "rows": [
+    {
+     "label": "Dreamfoil",
+     "sub": "27 silver each",
+     "value": "-49%",
+     "color": "red",
+     "icon": "item:Dreamfoil",
+     "show": "+0"
+    },
+    {
+     "label": "Gromsblood",
+     "sub": "24 silver each",
+     "value": "-50%",
+     "color": "red",
+     "icon": "item:Gromsblood",
+     "show": "gromsblood"
+    },
+    {
+     "label": "Sungrass",
+     "sub": "6 silver each",
+     "value": "-59%",
+     "color": "red",
+     "icon": "item:Sungrass",
+     "show": "sungrass"
+    }
+   ]
+  },
+  {
+   "at": "now look at",
+   "type": "list",
+   "head": "WHAT WENT UP",
+   "rows": [
+    {
+     "label": "Arcane Crystal",
+     "sub": "15.65g each",
+     "value": "+33%",
+     "color": "green",
+     "icon": "item:Arcane Crystal",
+     "show": "arcane crystal"
+    },
+    {
+     "label": "Living Essence",
+     "sub": "6.78g each",
+     "value": "+14%",
+     "color": "green",
+     "icon": "item:Living Essence",
+     "show": "living essence"
+    },
+    {
+     "label": "Felcloth",
+     "sub": "1.39g each",
+     "value": "+69%",
+     "color": "green",
+     "icon": "item:Felcloth",
+     "show": "felcloth"
+    },
+    {
+     "label": "Thorium Ore",
+     "sub": "23 silver each",
+     "value": "+6%",
+     "color": "gold",
+     "icon": "item:Thorium Ore",
+     "show": "plain thorium"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Stop Farming Herbs for Gold, Farm This | WoW Forever",
+  "text": "Herbs lost about half their value after the December 17 hotfix. Here's what went up instead. Prices are from December 25, US Normal Alliance.",
+  "path": "/market/",
+  "tags": [
+   "wow forever gold farm",
+   "gold farming",
+   "herbalism",
+   "mining",
+   "auction house"
+  ],
+  "comment": "What are you farming right now? Prices for your realm: https://infinitysims.org/market/",
+  "question": "What are you farming right now?",
+  "hashtags": [
+   "#WoWGold",
+   "#GoldFarm"
+  ]
+ }
+}

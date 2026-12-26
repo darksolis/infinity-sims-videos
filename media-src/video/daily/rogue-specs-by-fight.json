@@ -1,0 +1,168 @@
+{
+ "slug": "rogue-specs-by-fight",
+ "date": "2026-12-26",
+ "topic": "Which Rogue spec: Rogues are at the top of the raid damage talk",
+ "say": "Rogues, your spec barely matters. Until the boss lives longer. We simmed all three in their best Phase 2 gear. On a one minute kill, Subtlety does twelve thirty-five. Assassination, twelve twenty-six. Combat, twelve eleven. That's two percent apart. Now make it five minutes. Subtlety, eleven fifty-five. Assassination, eleven hundred. Combat drops to ten thirty-nine. Now it's eleven percent. So how long are your kills? Sim your own Rogue. It's free, at infinity sims dot org.",
+ "captions": [
+  [
+   "twelve thirty-five",
+   "1,235"
+  ],
+  [
+   "twelve twenty-six",
+   "1,226"
+  ],
+  [
+   "twelve eleven",
+   "1,211"
+  ],
+  [
+   "two percent",
+   "2%"
+  ],
+  [
+   "eleven fifty-five",
+   "1,155"
+  ],
+  [
+   "eleven hundred",
+   "1,100"
+  ],
+  [
+   "ten thirty-nine",
+   "1,039"
+  ],
+  [
+   "eleven percent",
+   "11%"
+  ]
+ ],
+ "color": "rogue",
+ "bg": "sim",
+ "credit": "WoWSims, Dec 26: Phase 2 best in slot, one boss standing still",
+ "out": "SIM YOUR ROGUE",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:rogue",
+  "say": [
+   "YOUR ROGUE SPEC",
+   "BARELY MATTERS?"
+  ],
+  "when": [
+   0.1,
+   "barely matters"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "we simmed",
+   "type": "bars",
+   "head": "1 MINUTE KILL",
+   "max": 1300,
+   "rows": [
+    {
+     "label": "Subtlety",
+     "value": 1235,
+     "color": "rogue",
+     "icon": "crest:rogue",
+     "show": "subtlety does"
+    },
+    {
+     "label": "Assassination",
+     "value": 1226,
+     "color": "green",
+     "icon": "crest:rogue",
+     "show": "assassination"
+    },
+    {
+     "label": "Combat",
+     "value": 1211,
+     "color": "red",
+     "icon": "crest:rogue",
+     "show": "combat"
+    }
+   ]
+  },
+  {
+   "at": "that's two",
+   "type": "big",
+   "head": "1 MINUTE KILL",
+   "icon": "crest:rogue",
+   "lines": [
+    {
+     "s": "2%",
+     "c": "gold",
+     "size": 330
+    },
+    {
+     "s": "FIRST TO LAST",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "at": "now make it",
+   "type": "bars",
+   "head": "5 MINUTE FIGHT",
+   "max": 1300,
+   "rows": [
+    {
+     "label": "Subtlety",
+     "value": 1155,
+     "color": "rogue",
+     "icon": "crest:rogue",
+     "show": "subtlety#2"
+    },
+    {
+     "label": "Assassination",
+     "value": 1100,
+     "color": "green",
+     "icon": "crest:rogue",
+     "show": "assassination#2"
+    },
+    {
+     "label": "Combat",
+     "value": 1039,
+     "color": "red",
+     "icon": "crest:rogue",
+     "show": "combat drops"
+    }
+   ]
+  },
+  {
+   "at": "now it's eleven",
+   "type": "big",
+   "head": "5 MINUTE FIGHT",
+   "icon": "crest:rogue",
+   "lines": [
+    {
+     "s": "11%",
+     "c": "red",
+     "size": 330
+    },
+    {
+     "s": "FIRST TO LAST",
+     "size": 100
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Best Rogue Spec? It Depends on the Fight | WoW Forever",
+  "text": "Subtlety, Assassination and Combat in their own Phase 2 best in slot gear, on a 1 minute kill and a 5 minute fight. Simmed December 26 with WoWSims.",
+  "path": "/dps-rankings/",
+  "tags": [
+   "wow forever rogue",
+   "subtlety rogue",
+   "assassination rogue",
+   "combat rogue",
+   "rogue dps"
+  ],
+  "comment": "Rogues: which spec are you raiding as? Sim yours free: https://infinitysims.org/dps-rankings/",
+  "question": "Which Rogue spec are you raiding as?",
+  "hashtags": [
+   "#Rogue",
+   "#DPS"
+  ]
+ }
+}

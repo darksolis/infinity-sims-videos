@@ -1,0 +1,231 @@
+{
+ "slug": "flask-price-crash",
+ "date": "2026-12-25",
+ "topic": "Raid costs: Icy Veins news and the Dec 17 herb hotfix thread",
+ "say": "Raid flasks just lost more than half their price. On December seventeenth, Flask of Supreme Power cost thirty-six gold. The next day, twenty-one. Today, under fifteen. Here's why. Blizzard doubled the herbs in most nodes, and gave high-level herbs a chance at a bonus Black Lotus. So Black Lotus fell from seventeen gold to seven. And Mongoose, from eighty-five silver to thirty-four. If your raid buys flasks this week, check today's price first. It's free, at infinity sims dot org.",
+ "captions": [
+  [
+   "december seventeenth",
+   "December 17"
+  ],
+  [
+   "thirty-six gold",
+   "36 gold"
+  ],
+  [
+   "twenty-one",
+   "21"
+  ],
+  [
+   "fifteen",
+   "15"
+  ],
+  [
+   "seventeen gold",
+   "17 gold"
+  ],
+  [
+   "eighty-five silver",
+   "85 silver"
+  ],
+  [
+   "thirty-four",
+   "34"
+  ]
+ ],
+ "color": "#5be08a",
+ "bg": "sim",
+ "credit": "US Normal Alliance auction house, Dec 25",
+ "out": "TODAY'S PRICES",
+ "out2": "US AND EU, FREE",
+ "hook": {
+  "img": "card:rogue",
+  "say": [
+   "FLASKS JUST LOST",
+   "HALF THEIR PRICE"
+  ],
+  "when": [
+   0.1,
+   "more than half"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "on december",
+   "type": "line",
+   "head": "FLASK OF SUPREME POWER",
+   "icon": "item:Flask of Supreme Power",
+   "name": "Gold each",
+   "points": [
+    [
+     "Dec 9",
+     32.96
+    ],
+    [
+     "Dec 10",
+     33.35
+    ],
+    [
+     "Dec 11",
+     24.41
+    ],
+    [
+     "Dec 12",
+     24.9
+    ],
+    [
+     "Dec 13",
+     28.26
+    ],
+    [
+     "Dec 14",
+     31.9
+    ],
+    [
+     "Dec 15",
+     36.4
+    ],
+    [
+     "Dec 16",
+     34.31
+    ],
+    [
+     "Dec 17",
+     35.91
+    ],
+    [
+     "Dec 18",
+     21.2
+    ],
+    [
+     "Dec 19",
+     19.94
+    ],
+    [
+     "Dec 20",
+     19.39
+    ],
+    [
+     "Dec 22",
+     19.75
+    ],
+    [
+     "Dec 23",
+     18.36
+    ],
+    [
+     "Dec 24",
+     16.0
+    ],
+    [
+     "Dec 25",
+     14.84
+    ]
+   ],
+   "draw": "under fifteen",
+   "color": "gold",
+   "unit": "g",
+   "dp": 0,
+   "marks": [
+    {
+     "i": 8,
+     "show": "thirty-six",
+     "c": "#fff",
+     "label": "36g"
+    },
+    {
+     "i": 9,
+     "show": "twenty-one",
+     "c": "orange",
+     "label": "21g"
+    },
+    {
+     "i": -1,
+     "show": "under fifteen",
+     "c": "green",
+     "label": "14.8g"
+    }
+   ]
+  },
+  {
+   "at": "here's why",
+   "type": "big",
+   "head": "THE DEC 17 HOTFIX",
+   "credit": "Blizzard hotfixes, December 17",
+   "icon": "item:Dreamfoil",
+   "lines": [
+    {
+     "s": "2X HERBS",
+     "c": "green",
+     "show": "doubled"
+    },
+    {
+     "s": "PER NODE",
+     "show": "doubled"
+    },
+    {
+     "s": "+ BONUS LOTUS",
+     "c": "gold",
+     "show": "bonus"
+    }
+   ]
+  },
+  {
+   "at": "so black lotus",
+   "type": "list",
+   "head": "IT ALL GOT CHEAPER",
+   "rows": [
+    {
+     "label": "Black Lotus",
+     "sub": "was 17.30g on Dec 17",
+     "value": "7.14g",
+     "color": "green",
+     "icon": "item:Black Lotus",
+     "show": "seven#2"
+    },
+    {
+     "label": "Mongoose",
+     "sub": "was 85s on Dec 17",
+     "value": "34s",
+     "color": "green",
+     "icon": "item:Elixir of the Mongoose",
+     "show": "thirty-four"
+    },
+    {
+     "label": "Greater Arcane",
+     "sub": "was 1.73g on Dec 17",
+     "value": "73s",
+     "color": "green",
+     "icon": "item:Greater Arcane Elixir",
+     "show": ">thirty-four"
+    },
+    {
+     "label": "Major Mana Potion",
+     "sub": "was 1.50g on Dec 17",
+     "value": "80s",
+     "color": "green",
+     "icon": "item:Major Mana Potion",
+     "show": "if your raid"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Raid Flasks Just Lost Half Their Price | WoW Forever",
+  "text": "Flask of Supreme Power went from 36 gold to under 15 in eight days. Here's what Blizzard changed and what else got cheaper. Prices are from December 25, US Normal Alliance.",
+  "path": "/market/?tab=stock",
+  "tags": [
+   "wow forever gold",
+   "flask price",
+   "black lotus",
+   "auction house",
+   "raid consumables"
+  ],
+  "comment": "What does a flask cost on your server today? Live prices: https://infinitysims.org/market/",
+  "question": "What does a flask cost on your server?",
+  "hashtags": [
+   "#WoWGold",
+   "#AuctionHouse"
+  ]
+ }
+}

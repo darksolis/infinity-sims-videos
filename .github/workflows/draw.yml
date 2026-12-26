@@ -1,0 +1,47 @@
+name: Draw daily Shorts
+
+# Draws and finishes daily Shorts and puts them in the "shorts" release, where the YouTube upload and Buffer pick them up.
+# Started by hand only. No keys, and no pull request trigger, so nobody else's code runs here.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Topic slugs with spaces between'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: draw
+
+jobs:
+  draw:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      SLUGS: ${{ inputs.slugs }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: '[[ "$SLUGS" =~ ^[a-z0-9\ -]+$ ]]'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Browser, ffmpeg and sound
+        run: |
+          cd web && npm ci --no-audit --no-fund
+          # now and then a machine hangs here on a download: give up after 5 minutes and try again
+          for i in 1 2 3; do
+            timeout -k 10 300 npx playwright install --with-deps chromium-headless-shell && ok=1 && break
+            sudo pkill -9 -f apt-get || true; sudo dpkg --configure -a || true
+          done
+          [ "$ok" = 1 ]; sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fluidsynth fluid-soundfont-gm
+          pip install -q --break-system-packages mido pyloudnorm scipy numpy
+      - name: Draw and finish
+        run: read -ra list <<< "$SLUGS"; bash tools/daily-shorts/make.sh "$PWD/out" "${list[@]}"
+      - name: Keep them in the release
+        run: |
+          gh release view shorts >/dev/null 2>&1 || gh release create shorts --title "Daily Shorts" --notes "Finished daily Shorts from infinitysims.org."
+          gh release upload shorts out/release/* --clobber

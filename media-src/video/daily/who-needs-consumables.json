@@ -1,0 +1,166 @@
+{
+ "slug": "who-needs-consumables",
+ "date": "2026-12-26",
+ "topic": "Raid cost threads: do you really need consumables?",
+ "say": "Which class needs consumables the most? We simmed seventeen damage specs with a full raid kit, then with nothing. An Assassination Rogue gains twelve percent. Arms Warrior, thirteen. Fire Mage, twenty-five. Balance Druid, thirty-three. And Affliction Warlock? Thirty-seven percent. That's three hundred more DPS. One flask alone adds a hundred and thirty-four. And right now, that flask costs about fifteen gold. See what your own raid kit costs today. It's free, at infinity sims dot org.",
+ "captions": [
+  [
+   "seventeen",
+   "17"
+  ],
+  [
+   "twelve percent",
+   "12%"
+  ],
+  [
+   "thirteen",
+   "13%"
+  ],
+  [
+   "twenty-five",
+   "25%"
+  ],
+  [
+   "thirty-three",
+   "33%"
+  ],
+  [
+   "thirty-seven percent",
+   "37%"
+  ],
+  [
+   "three hundred",
+   "300"
+  ],
+  [
+   "a hundred and thirty-four",
+   "134"
+  ],
+  [
+   "fifteen gold",
+   "15 gold"
+  ]
+ ],
+ "color": "warlock",
+ "bg": "sim",
+ "credit": "WoWSims, Dec 26: Phase 2 best in slot, one boss, 3 minutes",
+ "out": "PRICE YOUR RAID KIT",
+ "out2": "LIVE PRICES, FREE",
+ "hook": {
+  "img": "card:warlock",
+  "say": [
+   "WHO NEEDS",
+   "CONSUMABLES MOST?"
+  ],
+  "when": [
+   0.1,
+   "consumables the"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "we simmed",
+   "type": "bars",
+   "head": "DPS GAINED, FULL KIT",
+   "max": 40,
+   "unit": "%",
+   "credit": "WoWSims, Dec 26: Phase 2 best in slot, 3 minutes. No Hunter or Retribution sims",
+   "rows": [
+    {
+     "label": "Affliction Warlock",
+     "value": 37,
+     "color": "warlock",
+     "icon": "crest:warlock",
+     "show": "thirty-seven"
+    },
+    {
+     "label": "Balance Druid",
+     "value": 33,
+     "color": "druid",
+     "icon": "crest:druid",
+     "show": "balance druid"
+    },
+    {
+     "label": "Fire Mage",
+     "value": 25,
+     "color": "mage",
+     "icon": "crest:mage",
+     "show": "fire mage"
+    },
+    {
+     "label": "Arms Warrior",
+     "value": 13,
+     "color": "warrior",
+     "icon": "crest:warrior",
+     "show": "arms warrior"
+    },
+    {
+     "label": "Assassination Rogue",
+     "value": 12,
+     "color": "rogue",
+     "icon": "crest:rogue",
+     "show": "an assassination"
+    }
+   ]
+  },
+  {
+   "at": "that's three",
+   "type": "versus",
+   "head": "AFFLICTION WARLOCK",
+   "a": {
+    "label": "NOTHING",
+    "sub": "no consumables",
+    "value": 812,
+    "color": "#8f97aa",
+    "icon": "crest:warlock",
+    "show": "+0"
+   },
+   "b": {
+    "label": "FULL KIT",
+    "sub": "flask, food, elixirs, oil, potions",
+    "value": 1113,
+    "color": "warlock",
+    "icon": "crest:warlock",
+    "show": "three hundred"
+   }
+  },
+  {
+   "at": "one flask alone",
+   "type": "big",
+   "head": "FLASK OF SUPREME POWER",
+   "icon": "item:Flask of Supreme Power",
+   "credit": "Affliction Warlock. Price: US Normal Alliance, Dec 26",
+   "lines": [
+    {
+     "s": "+134 DPS",
+     "c": "green",
+     "show": "a hundred and"
+    },
+    {
+     "s": "ABOUT 15 GOLD",
+     "c": "gold",
+     "size": 120,
+     "show": "about fifteen"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Who Needs Consumables the Most? 17 Specs Simmed | WoW Forever",
+  "text": "We simmed 17 damage specs with a full set of flask, food, elixirs, oils and potions, then with none. Phase 2 best in slot, one boss, 3 minutes, simmed December 26 with WoWSims. Flask price is US Normal Alliance.",
+  "path": "/market/?tab=stock",
+  "tags": [
+   "wow forever consumables",
+   "raid prep",
+   "warlock dps",
+   "flask of supreme power",
+   "dps rankings"
+  ],
+  "comment": "Do you bring the full kit every raid? What yours costs today: https://infinitysims.org/market/",
+  "question": "Do you bring the full kit every raid?",
+  "hashtags": [
+   "#Warlock",
+   "#RaidPrep"
+  ]
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "slug": "mages-after-the-buff",
+ "date": "2026-12-25",
+ "topic": "Blizzard \"Mage Tuning Incoming\" thread, 66,000 views",
+ "say": "Blizzard just buffed Mages. It wasn't enough. On December twenty-second, Fireball got thirteen percent stronger, and Arcane Blast, fourteen. So we simmed every damage spec again, in its best Phase 2 gear. Arcane lands at nine hundred and thirteen. Fire, eight sixty-two. Frost, seven sixty-five. Only Smite Priest does less. The top spec, Subtlety Rogue, does almost twelve hundred. That's one boss, so big pulls are another story. And Blizzard says more class changes are coming in January. See the full list, at infinity sims dot org.",
+ "captions": [
+  [
+   "nine hundred and thirteen",
+   "913"
+  ],
+  [
+   "eight sixty-two",
+   "862"
+  ],
+  [
+   "seven sixty-five",
+   "765"
+  ],
+  [
+   "twelve hundred",
+   "1,200"
+  ],
+  [
+   "thirteen percent",
+   "13%"
+  ],
+  [
+   "fourteen",
+   "14%"
+  ],
+  [
+   "twenty-second",
+   "22"
+  ],
+  [
+   "Phase 2",
+   "Phase 2"
+  ]
+ ],
+ "color": "mage",
+ "bg": "sim",
+ "credit": "Simmed Dec 25 with WoWSims: Phase 2 best in slot, one boss, 3 minutes",
+ "mood": "drive",
+ "out": "SEE ALL 17 SPECS",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:mage",
+  "say": [
+   "MAGES GOT BUFFED",
+   "IT WASN'T ENOUGH"
+  ],
+  "when": [
+   0.1,
+   "it wasn't"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "on december",
+   "type": "list",
+   "head": "THE DEC 22 BUFF",
+   "credit": "Blizzard's forum post, December 21",
+   "rows": [
+    {
+     "label": "Fireball",
+     "sub": "base hit",
+     "value": "+13%",
+     "color": "mage",
+     "icon": "spell_fire_flamebolt",
+     "show": "fireball"
+    },
+    {
+     "label": "Arcane Blast",
+     "value": "+14%",
+     "color": "mage",
+     "icon": "spell_arcane_blast",
+     "show": "arcane blast"
+    },
+    {
+     "label": "Arcane Missiles",
+     "value": "+13%",
+     "color": "mage",
+     "icon": "spell_nature_starfall",
+     "show": "stronger"
+    },
+    {
+     "label": "Pyroblast",
+     "sub": "base hit",
+     "value": "+11%",
+     "color": "mage",
+     "icon": "spell_fire_fireball02",
+     "show": "and arcane"
+    }
+   ]
+  },
+  {
+   "at": "so we simmed",
+   "type": "bars",
+   "head": "DPS RANK, PHASE 2 GEAR",
+   "max": 1250,
+   "rows": [
+    {
+     "label": "#1 Subtlety Rogue",
+     "value": 1176,
+     "color": "rogue",
+     "icon": "crest:rogue",
+     "hl": "the top spec"
+    },
+    {
+     "label": "#13 Fury Warrior",
+     "value": 950,
+     "color": "warrior",
+     "icon": "crest:warrior"
+    },
+    {
+     "label": "#14 Arcane Mage",
+     "value": 913,
+     "color": "mage",
+     "icon": "crest:mage",
+     "show": "arcane lands"
+    },
+    {
+     "label": "#15 Fire Mage",
+     "value": 862,
+     "color": "mage",
+     "icon": "crest:mage",
+     "show": "fire eight"
+    },
+    {
+     "label": "#16 Frost Mage",
+     "value": 765,
+     "color": "mage",
+     "icon": "crest:mage",
+     "show": "frost seven"
+    },
+    {
+     "label": "#17 Smite Priest",
+     "value": 504,
+     "color": "priest",
+     "icon": "crest:priest",
+     "show": "only smite"
+    }
+   ]
+  },
+  {
+   "at": "that's one boss",
+   "type": "big",
+   "head": "ONE BOSS, ONE TARGET",
+   "icon": "crest:mage",
+   "lines": [
+    {
+     "s": "BIG PULLS?",
+     "c": "#fff"
+    },
+    {
+     "s": "ANOTHER STORY",
+     "c": "gold"
+    }
+   ]
+  },
+  {
+   "at": "and blizzard says",
+   "type": "big",
+   "head": "WHAT COMES NEXT",
+   "lines": [
+    {
+     "s": "MORE CLASS",
+     "size": 170
+    },
+    {
+     "s": "CHANGES",
+     "size": 170
+    },
+    {
+     "s": "IN JANUARY",
+     "c": "gold",
+     "show": "january",
+     "size": 190
+    }
+   ],
+   "credit": "Blizzard's forum post, December 21"
+  }
+ ],
+ "youtube": {
+  "title": "Mages Got Buffed. Are They Good Now? | WoW Forever",
+  "text": "Blizzard raised Fire and Arcane Mage damage on December 22. We simmed all 17 damage specs again to see where Mages land.",
+  "path": "/dps-rankings/",
+  "tags": [
+   "wow forever mage",
+   "mage buff",
+   "dps rankings",
+   "fire mage",
+   "arcane mage"
+  ],
+  "comment": "Mages: does it feel better in your raid since the 22nd? Full list: https://infinitysims.org/dps-rankings/",
+  "question": "Mages, does it feel better in raid?",
+  "hashtags": [
+   "#Mage",
+   "#DPS"
+  ]
+ }
+}
