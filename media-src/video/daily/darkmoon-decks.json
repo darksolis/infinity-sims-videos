@@ -1,0 +1,36 @@
+{
+ "slug": "darkmoon-decks", "music": "heist",
+ "date": "2026-12-27",
+ "topic": "The Darkmoon Faire opens January 4 and card prices are climbing",
+ "say": "Don't buy that Darkmoon deck yet. The Faire opens January fourth, and prices are climbing. An Elementals Deck was one hundred and five gold on December sixteenth. Today, it's two hundred and eighty. But look at the eight cards. Bought one by one, they cost two forty-three. That's thirty-seven gold saved. Warlords? The cards save you twenty-three. But Beasts is the other way around. There, the deck is cheaper. So check both first. It's free, at infinity sims dot org.",
+ "captions": [["january fourth", "January 4"], ["one hundred and five", "105"], ["december sixteenth", "December 16"], ["two hundred and eighty", "280"], ["two forty-three", "243"], ["thirty-seven", "37"], ["twenty-three", "23"]],
+ "color": "#b58bff",
+ "bg": "sim",
+ "credit": "US Normal Alliance auction house, December 27",
+ "out": "CHECK BOTH PRICES",
+ "out2": "LIVE AND FREE",
+ "hook": { "img": "/web/public/icons/inv_misc_ticket_tarot_maelstrom_01.webp", "say": ["DON'T BUY", "THAT DECK YET"], "when": [0.1, "darkmoon"], "y": 0.6 },
+ "scenes": [
+  { "at": "the faire", "type": "line", "head": "ELEMENTALS DECK", "icon": "inv_misc_ticket_tarot_maelstrom_01", "name": "Gold each", "unit": "g", "dp": 0, "color": "gold", "draw": ">eighty", "credit": "US Normal Alliance, average price each day",
+    "points": [["Dec 11", 155], ["Dec 12", 165], ["Dec 13", 150], ["Dec 14", 145], ["Dec 15", 106], ["Dec 16", 105], ["Dec 17", 140], ["Dec 18", 136], ["Dec 19", 151], ["Dec 20", 170], ["Dec 22", 181], ["Dec 23", 180], ["Dec 24", 209], ["Dec 25", 221], ["Dec 26", 239], ["Dec 27", 280]],
+    "marks": [ { "i": 5, "show": "one hundred", "c": "#fff", "label": "105g" }, { "i": -1, "show": ">eighty", "c": "gold", "label": "280g" } ] },
+  { "at": "but look", "type": "list", "head": "DECK OR 8 CARDS?", "rows": [
+    { "label": "Elementals Deck", "sub": "ready to turn in", "value": "280g", "color": "red", "icon": "inv_misc_ticket_tarot_maelstrom_01", "show": "+0" },
+    { "label": "The 8 cards", "sub": "Ace to Eight", "value": "243g", "color": "green", "icon": "inv_misc_ticket_tarot_maelstrom_01", "show": "two forty-three" },
+    { "label": "You save", "sub": "for one click", "value": "37g", "color": "gold", "show": "thirty-seven" }
+  ] },
+  { "at": "warlords", "type": "list", "head": "THE OTHER DECKS", "rows": [
+    { "label": "Warlords", "sub": "deck 196g, cards 173g", "value": "CARDS", "color": "green", "icon": "inv_misc_ticket_tarot_heroism_01", "show": "the cards save" },
+    { "label": "Beasts", "sub": "deck 100g, cards 116g", "value": "DECK", "color": "gold", "icon": "inv_misc_ticket_tarot_bluedragon_01", "show": "the deck is" }
+  ] }
+ ],
+ "youtube": {
+  "title": "Don't Buy That Darkmoon Deck Yet | WoW Forever",
+  "text": "Buying the eight cards beats buying the finished Elementals or Warlords deck right now. For Beasts, the deck is cheaper. Prices are from December 27, US Normal Alliance, and the Darkmoon Faire opens January 4.",
+  "path": "/market/",
+  "tags": ["wow forever gold", "darkmoon faire", "darkmoon cards", "elementals deck", "auction house"],
+  "comment": "Which deck are you going for? Live prices for every card: https://infinitysims.org/market/",
+  "question": "Which Darkmoon trinket are you going for?",
+  "hashtags": ["#DarkmoonFaire", "#WoWGold"]
+ }
+}

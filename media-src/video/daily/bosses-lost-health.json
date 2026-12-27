@@ -1,0 +1,35 @@
+{
+ "slug": "bosses-lost-health", "music": "war",
+ "date": "2026-12-27",
+ "topic": "Raid bosses that were nerfed: Blizzard's December 16 and 17 hotfixes, and raid content is what gets watched most",
+ "say": "This raid boss lost forty percent of its health. Did your raid notice? On December sixteenth, Blizzard cut health on most raid bosses. Onyxia lost a third. The Ancient of Decay, thirty-five percent. Ravus and Darlissa, forty percent each. The Time-Lost Battalion, forty. And The Wild King? Blizzard's notes said sixty. That was a typo. It's forty. So if you gave up in week one, go back. Every boss has a free 3D guide, at infinity sims dot org.",
+ "captions": [["forty percent", "40%"], ["thirty-five percent", "35%"], ["december sixteenth", "December 16"], ["sixty", "60"], ["forty", "40"]],
+ "color": "#c678ff",
+ "bg": "map",
+ "credit": "Blizzard's hotfix notes, December 16 and 17, 2026",
+ "out": "3D GUIDE FOR EVERY BOSS",
+ "out2": "IT'S FREE",
+ "hook": { "img": "/media-src/video/daily/img/the-wild-king.webp", "say": ["THIS BOSS LOST", "40% HEALTH"], "when": [0.1, "forty percent"], "y": 0.66 },
+ "scenes": [
+  { "at": "on december", "type": "bars", "head": "HEALTH REMOVED", "max": 44, "unit": "%", "rows": [
+    { "label": "Onyxia", "value": 33, "color": "orange", "icon": "/web/public/raidmaps/onyxias-lair/boss/onyxia.webp", "show": "onyxia lost" },
+    { "label": "Ancient of Decay", "value": 35, "color": "green", "icon": "/web/public/raidmaps/hyjal-summit/boss/ancient-of-decay.webp", "show": "the ancient" },
+    { "label": "Ravus and Darlissa", "value": 40, "color": "red", "icon": "/web/public/raidmaps/barrow-deeps/boss/ravus-and-darlissa.webp", "show": "ravus and" },
+    { "label": "Time-Lost Battalion", "value": 40, "color": "#8fb4ff", "icon": "/web/public/raidmaps/hyjal-summit/boss/time-lost-battalion.webp", "show": "the time-lost" },
+    { "label": "The Wild King", "value": 40, "color": "#c678ff", "icon": "/web/public/raidmaps/hyjal-pinnacle/boss/the-wild-king.webp", "show": "it's forty" }
+  ] },
+  { "at": "so if", "type": "big", "head": "STUCK IN WEEK ONE?", "icon": "/web/public/raidmaps/hyjal-pinnacle/boss/the-wild-king.webp", "lines": [
+    { "s": "GO BACK", "c": "gold", "show": "go back" },
+    { "s": "23 BOSSES IN 3D", "size": 120, "show": "every boss" }
+  ] }
+ ],
+ "youtube": {
+  "title": "These Raid Bosses Lost 40% of Their Health | WoW Forever",
+  "text": "Blizzard cut health on most raid bosses in the December 16 hotfix, and fixed a typo about The Wild King a day later: it's 40%, not 60%.",
+  "path": "/raids/",
+  "tags": ["wow forever raid", "hyjal summit", "barrow deeps", "onyxia", "wild king", "wow forever nerf"],
+  "comment": "Which boss did you go back to? 3D guides for all 23, free: https://infinitysims.org/raids/",
+  "question": "Which boss is your raid going back to?",
+  "hashtags": ["#HyjalSummit", "#RaidGuide"]
+ }
+}
