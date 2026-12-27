@@ -9,7 +9,7 @@
  "credit": "Blizzard's hotfix notes, December 16 and 17, 2026",
  "out": "3D GUIDE FOR EVERY BOSS",
  "out2": "IT'S FREE",
- "hook": { "img": "/media-src/video/daily/img/the-wild-king.webp", "say": ["THIS BOSS LOST", "40% HEALTH"], "when": [0.1, "forty percent"], "y": 0.66 },
+ "hook": { "img": "/media-src/video/daily/img/the-wild-king.webp", "say": ["THIS BOSS LOST", "40% HEALTH"], "when": [0.1, "forty percent"], "y": 0.66, "dark": 0.18 },
  "scenes": [
   { "at": "on december", "type": "bars", "head": "HEALTH REMOVED", "max": 44, "unit": "%", "rows": [
     { "label": "Onyxia", "value": 33, "color": "orange", "icon": "/web/public/raidmaps/onyxias-lair/boss/onyxia.webp", "show": "onyxia lost" },

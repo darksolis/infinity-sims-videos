@@ -1,0 +1,33 @@
+{
+ "slug": "fury-best-race", "music": "hype",
+ "date": "2026-12-27",
+ "topic": "Which race is best: asked for every class, and Fury is one of the top raid specs",
+ "say": "Did you pick the wrong race for your Fury Warrior? We simmed all ten in the same Phase 2 gear. Skyborne wins, at nine fifty-eight. Undead, nine fifty-six. Orc, nine forty-nine. And Tauren is last, at nine forty-two. So first to last is just sixteen DPS. One Elixir of the Mongoose gives you twenty-six. For thirty-five silver. So play the race you like. Just drink your elixir. See every spec's best race, free, at infinity sims dot org.",
+ "captions": [["nine fifty-eight", "958"], ["nine fifty-six", "956"], ["nine forty-nine", "949"], ["nine forty-two", "942"], ["sixteen", "16"], ["twenty-six", "26"], ["thirty-five", "35"], ["all ten", "all 10"]],
+ "color": "warrior",
+ "bg": "sim",
+ "credit": "WoWSims, Dec 27: Fury in Phase 2 best in slot, 3 minute boss fight",
+ "out": "BEST RACE FOR YOUR SPEC",
+ "out2": "IT'S FREE",
+ "hook": { "img": "card:warrior", "say": ["WRONG RACE FOR", "YOUR WARRIOR?"], "when": [0.1, "your fury"] },
+ "scenes": [
+  { "at": "we simmed", "type": "bars", "head": "FURY WARRIOR DPS", "max": 1000, "rows": [
+    { "label": "Skyborne", "value": 958, "color": "gold", "icon": "/web/public/img/races/race-skyborne-highorder.webp", "show": "skyborne wins" },
+    { "label": "Undead", "value": 956, "color": "warrior", "icon": "achievement_character_undead_male", "show": "undead" },
+    { "label": "Orc", "value": 949, "color": "warrior", "icon": "achievement_character_orc_male", "show": "orc" },
+    { "label": "Tauren", "value": 942, "color": "red", "icon": "achievement_character_tauren_male", "show": "and tauren" }
+  ] },
+  { "at": "so first", "type": "versus", "head": "WHAT MATTERS MORE?",
+    "a": { "label": "RACE", "sub": "best to worst", "value": 16, "color": "#8f97aa", "icon": "achievement_character_tauren_male", "show": "sixteen" },
+    "b": { "label": "MONGOOSE", "sub": "35 silver", "value": 26, "color": "green", "icon": "item:Elixir of the Mongoose", "show": "twenty-six" } }
+ ],
+ "youtube": {
+  "title": "Did You Pick the Wrong Race? | WoW Forever Fury Warrior",
+  "text": "All ten races on a Fury Warrior in the same Phase 2 best in slot gear. First to last is 16 DPS. One Elixir of the Mongoose adds 26 for about 35 silver on US Normal Alliance.",
+  "path": "/races/",
+  "tags": ["wow forever warrior", "fury warrior", "best race", "best race fury warrior", "wow forever races"],
+  "comment": "What race is your main? Best race for every spec, free: https://infinitysims.org/races/",
+  "question": "What race is your Warrior?",
+  "hashtags": ["#FuryWarrior", "#Warrior"]
+ }
+}
