@@ -1,0 +1,34 @@
+{
+ "slug": "crusader-or-strength", "music": "dread",
+ "date": "2026-12-28",
+ "topic": "Our new Enchants tab: Crusader against Strength on a Warrior's weapon",
+ "say": "Warriors, check your weapon enchant. For Fury, fifteen Strength on your main hand adds nine DPS. Superior Striking adds seven. Crusader? Thirty. That's twenty-one more, from one enchant. On Arms, it's even bigger. Swapping Strength for Crusader is thirty-one more DPS. But mind your off hand. There, Crusader only adds thirteen. You can now see what every enchant adds to your own gear, free, at infinity sims dot org.",
+ "captions": [["fifteen strength", "15 Strength"], ["adds nine", "adds 9"], ["adds seven", "adds 7"], ["thirty-one", "31"], ["twenty-one", "21"], ["thirty", "30"], ["thirteen", "13"]],
+ "color": "warrior",
+ "bg": "sim",
+ "credit": "WoWSims, Dec 27: Phase 2 best in slot, 3 minute boss fight",
+ "out": "CHECK YOUR ENCHANTS",
+ "out2": "IT'S FREE",
+ "hook": { "img": "card:warrior", "say": ["WRONG WEAPON", "ENCHANT?"], "when": [0.1, "weapon enchant"] },
+ "scenes": [
+  { "at": "for fury", "type": "bars", "head": "FURY MAIN HAND", "max": 33, "rows": [
+    { "label": "Strength +15", "value": 9, "color": "warrior", "icon": "spell_holy_blessingofstrength", "show": "adds nine" },
+    { "label": "Superior Striking", "value": 7, "color": "#8f97aa", "icon": "inv_sword_04", "show": "adds seven" },
+    { "label": "Crusader", "value": 30, "color": "gold", "icon": "spell_holy_holybolt", "show": "thirty" }
+  ] },
+  { "at": "on arms", "type": "list", "head": "STRENGTH TO CRUSADER", "rows": [
+    { "label": "Fury", "sub": "main hand", "value": "+21", "color": "green", "icon": "ability_warrior_innerrage", "show": "+0" },
+    { "label": "Arms", "sub": "two-hander", "value": "+31", "color": "gold", "icon": "ability_warrior_savageblow", "show": "thirty-one" },
+    { "label": "Fury off hand", "sub": "adds 13, Strength adds 9", "value": "+4", "color": "#8f97aa", "icon": "ability_warrior_innerrage", "show": "thirteen" }
+  ] }
+ ],
+ "youtube": {
+  "title": "Crusader or Strength? | WoW Forever Warrior Weapon Enchants",
+  "text": "What each weapon enchant adds to a Fury and an Arms Warrior in Phase 2 best in slot gear. Our new Enchants tab shows it for your own gear.",
+  "path": "/planner/?tab=enchants",
+  "tags": ["wow forever warrior", "crusader enchant", "weapon enchant", "fury warrior", "arms warrior", "best enchants"],
+  "comment": "See what every enchant adds to your own gear, free: https://infinitysims.org/planner/?tab=enchants",
+  "question": "What's on your weapon?",
+  "hashtags": ["#Warrior", "#FuryWarrior"]
+ }
+}

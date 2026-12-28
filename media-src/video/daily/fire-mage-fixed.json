@@ -1,0 +1,35 @@
+{
+ "slug": "fire-mage-fixed", "music": "chill",
+ "date": "2026-12-28",
+ "topic": "Correction: our Fire Mage list was wrong. With a proper one, Fire goes from 15th to 6th",
+ "say": "We got Fire Mage wrong. On Christmas, we said only Frost and Smite do less. But the problem was our own gear list. It was stacked with Spirit, and it had no hit. So now the sim measures every stat in real raid gear. The old list did eight sixty-two. The new one does eleven twenty. That moves Fire from fifteenth to sixth. Frost gained two hundred, too. So if you copied our old list, check the new one. It's free, at infinity sims dot org.",
+ "captions": [["eight sixty-two", "862"], ["eleven twenty", "1,120"], ["two hundred", "200"], ["fifteenth", "15th"], ["sixth", "6th"]],
+ "color": "mage",
+ "bg": "sim",
+ "credit": "WoWSims, Dec 27: Phase 2 best in slot, one boss, 3 minutes",
+ "out": "CHECK THE NEW LIST",
+ "out2": "IT'S FREE",
+ "hook": { "img": "card:mage", "say": ["WE GOT FIRE MAGE", "WRONG"], "when": [0.1, "wrong"] },
+ "scenes": [
+  { "at": "but the problem", "type": "list", "head": "OUR OLD LIST", "rows": [
+    { "label": "Spirit", "sub": "adds no damage in raid gear", "value": "232", "color": "red", "icon": "inv_enchant_essenceeternallarge", "show": "spirit" },
+    { "label": "Hit", "sub": "you need 17% on a raid boss", "value": "0", "color": "red", "icon": "spell_fire_flamebolt", "show": "no hit" }
+  ] },
+  { "at": "the old list", "type": "versus", "head": "FIRE MAGE DPS",
+    "a": { "label": "OLD LIST", "sub": "15th of 17", "value": 862, "color": "#8f97aa", "icon": "spell_fire_flamebolt", "show": "eight sixty-two" },
+    "b": { "label": "NEW LIST", "sub": "6th of 17", "value": 1120, "color": "green", "icon": "spell_fire_flamebolt", "show": "eleven twenty" } },
+  { "at": "frost gained", "type": "list", "head": "WHAT THE NEW LISTS ADD", "rows": [
+    { "label": "Fire Mage", "sub": "862 to 1,120", "value": "+258", "color": "green", "icon": "spell_fire_flamebolt", "show": "+0" },
+    { "label": "Frost Mage", "sub": "766 to 967", "value": "+201", "color": "green", "icon": "spell_frost_frostbolt02", "show": "two hundred" }
+  ] }
+ ],
+ "youtube": {
+  "title": "We Got Fire Mage Wrong | WoW Forever Best in Slot",
+  "text": "Our old Fire Mage list was stacked with Spirit and had no hit. The new one is tuned by the sim in real raid gear: 1,120 DPS instead of 862, and 6th of 17 damage specs instead of 15th.",
+  "path": "/mage/fire/bis/phase-2/",
+  "tags": ["wow forever mage", "fire mage", "fire mage bis", "mage best in slot", "wow forever dps rankings"],
+  "comment": "The new Fire Mage list, free: https://infinitysims.org/mage/fire/bis/phase-2/",
+  "question": "How much hit do you have right now?",
+  "hashtags": ["#Mage", "#FireMage"]
+ }
+}
