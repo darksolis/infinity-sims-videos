@@ -1,0 +1,138 @@
+{
+ "slug": "warrior-macros",
+ "music": "hype",
+ "date": "2026-12-28",
+ "topic": "Three macros every Warrior needs: the macro Short is our most watched on YouTube, and the Director's board asks for one per class. Macros warrior-076, warrior-077 and warrior-058 in macros.json",
+ "say": "Warriors, your Charge button dies in combat. One macro fixes it. Out of combat, it charges. In combat, the same key intercepts. Wrong stance? It switches you first. Press again, and you're gone. Number two, Overpower. Your target dodges, and you're in the wrong stance. Same key. Press, press, done. Number three, two attacks on one key. Heroic Strike normally. Cleave when you hold shift. Copy all three, free, at infinity sims dot org.",
+ "captions": [
+  [
+   "one macro",
+   "1 macro"
+  ],
+  [
+   "one key",
+   "1 key"
+  ],
+  [
+   "number two",
+   "Number 2"
+  ],
+  [
+   "number three",
+   "Number 3"
+  ]
+ ],
+ "color": "warrior",
+ "bg": "sim",
+ "credit": "Charge macro needs Intercept, level 30",
+ "out": "COPY ALL THREE",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:warrior",
+  "say": [
+   "YOUR CHARGE BUTTON",
+   "DIES IN COMBAT"
+  ],
+  "when": [
+   0.1,
+   "dies in"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "out of combat",
+   "type": "list",
+   "head": "1 KEY: CHARGE",
+   "rows": [
+    {
+     "label": "Out of combat",
+     "sub": "from Battle Stance",
+     "value": "Charge",
+     "color": "warrior",
+     "icon": "f/132337",
+     "show": "it charges"
+    },
+    {
+     "label": "In combat",
+     "sub": "from Berserker Stance",
+     "value": "Intercept",
+     "color": "red",
+     "icon": "f/132307",
+     "show": "intercepts"
+    },
+    {
+     "label": "Wrong stance?",
+     "sub": "it switches you",
+     "value": "Press again",
+     "color": "gold",
+     "icon": "f/132341",
+     "show": "press again"
+    }
+   ]
+  },
+  {
+   "at": "number two",
+   "type": "list",
+   "head": "1 KEY: OVERPOWER",
+   "rows": [
+    {
+     "label": "First press",
+     "sub": "in the wrong stance",
+     "value": "Battle Stance",
+     "color": "gold",
+     "icon": "f/132349",
+     "show": "press press"
+    },
+    {
+     "label": "Second press",
+     "sub": "after a dodge",
+     "value": "Overpower",
+     "color": "red",
+     "icon": "f/132223",
+     "show": "done"
+    }
+   ]
+  },
+  {
+   "at": "number three",
+   "type": "list",
+   "head": "1 KEY: 2 ATTACKS",
+   "rows": [
+    {
+     "label": "Press",
+     "value": "Heroic Strike",
+     "color": "warrior",
+     "icon": "f/132282",
+     "show": "heroic strike"
+    },
+    {
+     "label": "Hold Shift",
+     "value": "Cleave",
+     "color": "orange",
+     "icon": "f/132338",
+     "show": "cleave when"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "3 Macros Every Warrior Needs | WoW Forever",
+  "text": "Charge and Intercept on one key, Overpower from any stance, and Heroic Strike with Cleave on shift. Copy them from our Warrior macro page.",
+  "path": "/macros/warrior/",
+  "tags": [
+   "wow forever warrior",
+   "warrior macros",
+   "wow forever macros",
+   "charge intercept macro",
+   "overpower macro",
+   "fury warrior",
+   "arms warrior"
+  ],
+  "comment": "Copy all three Warrior macros, free: https://infinitysims.org/macros/warrior/",
+  "question": "Which macro can't you play without?",
+  "hashtags": [
+   "#Warrior",
+   "#Macros"
+  ]
+ }
+}

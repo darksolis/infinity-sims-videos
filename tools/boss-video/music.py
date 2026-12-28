@@ -80,6 +80,11 @@ def ping(f=880,d=.5): t=T(d);return (np.sin(2*np.pi*f*t)+.4*np.sin(4*np.pi*f*t))
 def ghost(d=1.1): t=T(d);x=sum(np.sin(2*np.pi*(f*t+3*np.sin(2*np.pi*5*t)/5)) for f in(196,233,277,370));return (x*.22+bp(rng.standard_normal(len(t)),600,2600)*.5)*np.sin(np.pi*(t/d)**.4)
 def zap(d): t=T(d);return (np.sign(np.sin(2*np.pi*73*t))*.25+np.sin(2*np.pi*146*t+3*np.sin(2*np.pi*37*t))*.5+bp(rng.standard_normal(len(t)),2000,7000)*.18)*(1+.25*np.sin(2*np.pi*13*t))*np.minimum(1,t*6)*np.minimum(1,(d-t)*8)
 def slash(): return whoosh(.28,900,7000,False)*1.3
+# a few sillier ones, for the story Shorts (D268)
+def sweep(f0,f1,d,shape=1): t=T(d);k=(t/d)**shape;return np.sin(2*np.pi*np.cumsum(f0+(f1-f0)*k)/SR)
+def bonk(f=480): t=T(.28);return (np.sin(2*np.pi*(f*t-f*.9*t*t))+.5*np.sin(2*np.pi*f*2.76*t)*np.exp(-t*30))*np.exp(-t*16)
+def scream(d): t=T(d);v=1+.05*np.sin(2*np.pi*9*t);p=2*np.pi*np.cumsum((760-330*t/d)*v)/SR;x=sum(np.sin(p*h)/h for h in range(1,9));return bp(x,600,3000)*np.minimum(1,t*30)*np.minimum(1,(d-t)*14)*.8
+def flame(d): t=T(d);return (lpf(rng.standard_normal(len(t)),900)*1.6+bp(rng.standard_normal(len(t)),900,5000)*.35)*(1+.35*np.sin(2*np.pi*11*t)*np.sin(2*np.pi*3.7*t))*np.minimum(1,t*9)*np.minimum(1,(d-t)*4)
 def bell(): t=T(3);return sum(np.sin(2*np.pi*f*t)*np.exp(-t*k)*g for f,k,g in((587,1.4,.5),(1174,2,.3),(880,1.7,.35),(1761,2.6,.18)))
 for i,t in enumerate(info['shots']):
     if i and all(abs(t-s['t0'])>.05 for s in info['segs']): put(t-.3,whoosh(.55),.15,(-1)**i*.3)
@@ -107,6 +112,15 @@ for q in sorted(info['sounds'],key=lambda q:q['t']):
     elif k=='fx:stars' and some(k,t,.6): put(t,ping(740,.9),.2)
     elif k=='tap': put(t,bp(rng.standard_normal(int(.03*SR)),1500,6000)*np.exp(-T(.03)*160),g*1.6);put(t,ping(1320,.12),g*.35)  # a finger on glass (site-shorts)
     elif k=='clang': put(t,clang(),g)
+    elif k=='whip': put(t,whoosh(.2,900,9000),g*.8);put(t+.08,bp(rng.standard_normal(int(.09*SR)),700,7000)*np.exp(-T(.09)*45),g*2.2)
+    elif k=='stop': put(t,sweep(900,55,.75,.45)*np.exp(-T(.75)*2.2),g*.6);put(t,whoosh(.7,200,3000,False),g*.5)
+    elif k=='scream': put(t,scream(q.get('d',1)),g)
+    elif k=='bonk': put(t,bonk(q.get('f',480)),g,rng.uniform(-.4,.4))
+    elif k=='chirp': put(t,sweep(q.get('f',1000),q.get('f',1000)*1.7,.11,.6)*np.sin(np.pi*T(.11)/.11),g,rng.uniform(-.7,.7))
+    elif k=='poof': put(t,whoosh(.4,500,4500,False),g*.7)
+    elif k=='flame': put(t,flame(q.get('d',1)),g*.7)
+    elif k=='chime': [put(t+i*.06,ping(784*q.get('f',1)*r,.9),g*.5) for i,r in enumerate((1,1.25,1.5,2))]
+    elif k=='pop': put(t,sweep(300,1100,.09)*np.sin(np.pi*T(.09)/.09),g)
     elif k=='bell': put(t,bell(),g)
     elif k=='roar': put(t,lpf(ghost(1.6),900)*2.2,g)
 put(info['segs'][-1]['t0']+.1,bell(),.2)
