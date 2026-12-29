@@ -1,0 +1,143 @@
+{
+ "slug": "gharalis-feign-death",
+ "music": "dread",
+ "date": "2026-12-29",
+ "topic": "The owner heard about a Feign Death cheese on the Council of Thorns. No source for it; the Council's known cheese was closed December 17. What Feign Death does break is Gharalis: raids stuck in combat, still happening December 27 (Blizzard's EU and US forums; classicwowforever.com guide for the causes). Told as a warning, not a trick",
+ "say": "Hunters, do not Feign Death on this boss. Your whole raid could get stuck. This is Gharalis, in Hyjal Summit. Players say three things can bug him out. Pulling him early. A Rogue using Distract. Or a Hunter dropping him with Feign Death. Then nobody gets out of combat. One raid was stuck on Sunday for over forty minutes. So light all four pearls first. Then pull. Already stuck? Try logging everyone out for thirty minutes. Full fight guide, free, at infinity sims dot org.",
+ "captions": [
+  [
+   "three things",
+   "3 things"
+  ],
+  [
+   "forty minutes",
+   "40 minutes"
+  ],
+  [
+   "four pearls",
+   "4 pearls"
+  ],
+  [
+   "thirty minutes",
+   "30 minutes"
+  ]
+ ],
+ "color": "hunter",
+ "bg": "map",
+ "credit": "Player reports, Blizzard forums, Dec 15 to 28",
+ "out": "FULL FIGHT GUIDE",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "/media-src/video/daily/img/gharalis-the-abyssal.webp",
+  "y": 0.2,
+  "dark": 0.12,
+  "say": [
+   "DON'T FEIGN DEATH",
+   "ON THIS BOSS"
+  ],
+  "when": [
+   0.1,
+   "on this boss"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "players say",
+   "type": "list",
+   "head": "3 THINGS BUG HIM",
+   "rows": [
+    {
+     "label": "Pulling early",
+     "sub": "before the pearls are lit",
+     "value": "Stuck",
+     "color": "red",
+     "icon": "/web/public/raidmaps/hyjal-summit/boss/gharalis-the-abyssal.webp",
+     "show": "pulling him"
+    },
+    {
+     "label": "Distract",
+     "sub": "Rogues",
+     "value": "Stuck",
+     "color": "red",
+     "icon": "f/132289",
+     "show": "distract"
+    },
+    {
+     "label": "Feign Death",
+     "sub": "Hunters",
+     "value": "Stuck",
+     "color": "red",
+     "icon": "f/132293",
+     "show": "with feign"
+    }
+   ]
+  },
+  {
+   "at": "then nobody",
+   "type": "big",
+   "head": "STUCK IN COMBAT",
+   "icon": "/web/public/raidmaps/hyjal-summit/boss/gharalis-the-abyssal.webp",
+   "lines": [
+    {
+     "s": "40+ MINUTES",
+     "c": "red",
+     "show": "over forty"
+    },
+    {
+     "s": "ONE RAID, SUNDAY",
+     "size": 110,
+     "show": "one raid"
+    }
+   ]
+  },
+  {
+   "at": "so light",
+   "type": "list",
+   "head": "DO THIS",
+   "rows": [
+    {
+     "label": "Light all 4 pearls",
+     "value": "1st",
+     "color": "green",
+     "icon": "item:Black Pearl",
+     "show": "four pearls"
+    },
+    {
+     "label": "Then pull",
+     "value": "2nd",
+     "color": "green",
+     "icon": "/web/public/raidmaps/hyjal-summit/boss/gharalis-the-abyssal.webp",
+     "show": "then pull"
+    },
+    {
+     "label": "Still stuck?",
+     "sub": "all log out, it may help",
+     "value": "30 min",
+     "color": "gold",
+     "icon": "f/134415",
+     "show": "thirty minutes"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Don't Feign Death on This Boss! Hyjal Summit | WoW Forever",
+  "text": "Gharalis the Abyssal can get stuck in combat and lock your raid in with him. Players report it after early pulls, Distract and Feign Death. Light all four pearls before anyone touches him. Based on player reports on Blizzard's forums and other guides. Blizzard hasn't confirmed the cause.",
+  "path": "/raid-guides/hyjal-summit/gharalis-the-abyssal/",
+  "tags": [
+   "wow forever gharalis",
+   "gharalis the abyssal",
+   "hyjal summit guide",
+   "wow forever hyjal summit",
+   "feign death bug",
+   "wow forever hunter",
+   "stuck in combat"
+  ],
+  "comment": "Full Gharalis guide with a 3D map, free: https://infinitysims.org/raid-guides/hyjal-summit/gharalis-the-abyssal/",
+  "question": "Has your raid been stuck on Gharalis?",
+  "hashtags": [
+   "#HyjalSummit",
+   "#Hunter"
+  ]
+ }
+}
