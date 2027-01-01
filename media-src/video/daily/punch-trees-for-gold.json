@@ -1,0 +1,265 @@
+{
+ "slug": "punch-trees-for-gold",
+ "music": "chill",
+ "date": "2027-01-01",
+ "holiday": "new-year",
+ "topic": "What to farm (D290), first one: a farm without a profession. Players keep asking how to make gold and say farms are crowded. Numbers: farms.mts on January 1, 07:15 UTC, US Normal Alliance: Irontree Treants about 29g an hour (5 Living Essence an hour at 6.21g, after the 5% cut; Horde about 33g), best ore route Burning Steppes about 29g, best herb route Eastern Plaguelands about 41g. All estimates. Other first lines tried: 'These trees pay as well as mining', 'You don't need a profession to make gold'",
+ "say": "Broke in World of Warcraft Forever? Go punch trees. These treants in Felwood drop Living Essence, and one sells for about six gold. We estimate five an hour. That's about twenty-nine gold, the same as the best mining route. And you don't need a profession. It's a rare drop, so some hours will be bad. Got Herbalism? Skip this. Eastern Plaguelands is about forty-one. Get the map, free, at infinity sims dot org. No profession, and still...",
+ "captions": [
+  [
+   "about six gold",
+   "about 6 gold"
+  ],
+  [
+   "five an",
+   "5 an"
+  ],
+  [
+   "about twenty-nine gold",
+   "about 29 gold"
+  ],
+  [
+   "about forty-one",
+   "about 41"
+  ]
+ ],
+ "color": "warrior",
+ "bg": "sim",
+ "credit": "Our estimate. US Normal Alliance prices, night of Dec 31",
+ "out": "SEE THE ROUTE",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:warrior",
+  "say": [
+   "BROKE?",
+   "GO PUNCH TREES"
+  ],
+  "when": [
+   0.1,
+   "go punch"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "these treants",
+   "type": "map",
+   "head": "FELWOOD, LEVEL 52+",
+   "map": "/web/public/map/1448.webp",
+   "center": [
+    0.4965,
+    0.239
+   ],
+   "zoom": 3.3,
+   "dots": [
+    [
+     0.487,
+     0.204
+    ],
+    [
+     0.466,
+     0.238
+    ],
+    [
+     0.534,
+     0.231
+    ],
+    [
+     0.485,
+     0.212
+    ],
+    [
+     0.492,
+     0.202
+    ],
+    [
+     0.488,
+     0.194
+    ],
+    [
+     0.493,
+     0.185
+    ],
+    [
+     0.506,
+     0.208
+    ],
+    [
+     0.515,
+     0.217
+    ],
+    [
+     0.503,
+     0.186
+    ],
+    [
+     0.495,
+     0.18
+    ],
+    [
+     0.51,
+     0.193
+    ],
+    [
+     0.507,
+     0.211
+    ],
+    [
+     0.46,
+     0.241
+    ],
+    [
+     0.467,
+     0.251
+    ],
+    [
+     0.478,
+     0.265
+    ],
+    [
+     0.471,
+     0.229
+    ],
+    [
+     0.468,
+     0.239
+    ],
+    [
+     0.498,
+     0.291
+    ],
+    [
+     0.48,
+     0.28
+    ],
+    [
+     0.485,
+     0.298
+    ],
+    [
+     0.484,
+     0.292
+    ],
+    [
+     0.518,
+     0.255
+    ],
+    [
+     0.51,
+     0.249
+    ],
+    [
+     0.525,
+     0.246
+    ],
+    [
+     0.518,
+     0.242
+    ],
+    [
+     0.531,
+     0.236
+    ],
+    [
+     0.532,
+     0.221
+    ],
+    [
+     0.526,
+     0.212
+    ]
+   ],
+   "loop": [
+    [
+     0.4966,
+     0.1975
+    ],
+    [
+     0.5205,
+     0.2145
+    ],
+    [
+     0.5263,
+     0.2385
+    ],
+    [
+     0.494,
+     0.257
+    ],
+    [
+     0.4868,
+     0.2903
+    ],
+    [
+     0.4664,
+     0.2396
+    ]
+   ],
+   "draw": "six gold"
+  },
+  {
+   "at": "we estimate",
+   "type": "versus",
+   "head": "GOLD AN HOUR",
+   "unit": "g",
+   "a": {
+    "label": "Trees",
+    "sub": "no profession",
+    "value": 29,
+    "color": "green",
+    "icon": "item:Living Essence",
+    "show": "twenty-nine"
+   },
+   "b": {
+    "label": "Mining",
+    "sub": "Burning Steppes",
+    "value": 29,
+    "color": "warrior",
+    "icon": "item:Thorium Ore",
+    "show": "best mining"
+   }
+  },
+  {
+   "at": "got herbalism",
+   "type": "big",
+   "head": "GOT HERBALISM?",
+   "icon": "item:Dreamfoil",
+   "lines": [
+    {
+     "s": "SKIP THE TREES",
+     "size": 130,
+     "show": "skip this"
+    },
+    {
+     "s": "ABOUT 41G",
+     "c": "gold",
+     "size": 170,
+     "show": "forty-one"
+    },
+    {
+     "s": "EASTERN PLAGUELANDS",
+     "size": 90,
+     "show": "eastern"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Broke? Go Punch Trees | WoW Forever Gold Farm, No Profession",
+  "text": "Irontree Treants in Felwood drop Living Essence, about 6 gold each. Our estimate is five an hour, about 29 gold after the auction cut, the same as the best mining route. With Herbalism, Eastern Plaguelands is better at about 41. US Normal Alliance prices from the night of December 31; the hourly numbers are estimates and the drop is rare.",
+  "path": "/gold-farms/felwood-treants/",
+  "tags": [
+   "wow forever gold",
+   "wow forever gold farm",
+   "living essence",
+   "felwood farm",
+   "gold farm no profession",
+   "gold guide"
+  ],
+  "comment": "The map and today's price for this farm, free: https://infinitysims.org/gold-farms/felwood-treants/",
+  "question": "What do you farm when you're broke?",
+  "hashtags": [
+   "#Gold",
+   "#GoldFarm"
+  ]
+ }
+}

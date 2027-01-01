@@ -1,0 +1,155 @@
+{
+ "slug": "hunter-macros",
+ "music": "hype",
+ "date": "2026-12-30",
+ "topic": "Hunters are the loudest class on Blizzard's forum this week (three threads in the weekly top 50), and macros are our most watched Short on YouTube. Macros hunter-119, hunter-140 and hunter-141 in macros.json. Other first lines tried: 'You're using three buttons for one pet', 'Your pet is about to wipe the raid'",
+ "say": "Hunters, your pet just pulled the whole room. One button stops it. Your pet lets go, and comes back to you. Number two, one button for everything else. Pet gone? It calls it. Dead? It revives it. Hurt? It heals it. Number three, all four traps on one key. Freezing Trap normally. Hold shift, Immolation. Control, Frost. Alt, Explosive. Copy all three, free, at infinity sims dot org.",
+ "captions": [
+  [
+   "number two",
+   "Number 2"
+  ],
+  [
+   "number three",
+   "Number 3"
+  ],
+  [
+   "four traps",
+   "4 traps"
+  ],
+  [
+   "one key",
+   "1 key"
+  ],
+  [
+   "one button",
+   "1 button"
+  ]
+ ],
+ "color": "hunter",
+ "bg": "sim",
+ "credit": "All four traps need level 34",
+ "out": "COPY ALL THREE",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:hunter",
+  "say": [
+   "YOUR PET JUST PULLED",
+   "THE WHOLE ROOM"
+  ],
+  "when": [
+   0.1,
+   "the whole"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "one button",
+   "type": "list",
+   "head": "1 KEY: COME BACK",
+   "credit": "Hunter macros on infinitysims.org",
+   "rows": [
+    {
+     "label": "Stop attacking",
+     "sub": "pet goes passive",
+     "value": "1st",
+     "color": "red",
+     "icon": "f/132179",
+     "show": "lets go"
+    },
+    {
+     "label": "Follow me",
+     "sub": "same key press",
+     "value": "2nd",
+     "color": "hunter",
+     "icon": "f/132161",
+     "show": "comes back"
+    }
+   ]
+  },
+  {
+   "at": "number two",
+   "type": "list",
+   "head": "1 KEY: YOUR PET",
+   "credit": "Hunter macros on infinitysims.org",
+   "rows": [
+    {
+     "label": "Pet gone",
+     "value": "Call",
+     "color": "hunter",
+     "icon": "f/132161",
+     "show": "calls it"
+    },
+    {
+     "label": "Pet dead",
+     "value": "Revive",
+     "color": "gold",
+     "icon": "f/132163",
+     "show": "revives it"
+    },
+    {
+     "label": "Pet hurt",
+     "value": "Heal",
+     "color": "green",
+     "icon": "f/132179",
+     "show": "heals it"
+    }
+   ]
+  },
+  {
+   "at": "number three",
+   "type": "list",
+   "head": "1 KEY: 4 TRAPS",
+   "rows": [
+    {
+     "label": "Press",
+     "value": "Freezing",
+     "color": "mage",
+     "icon": "f/135834",
+     "show": "freezing trap"
+    },
+    {
+     "label": "Shift",
+     "value": "Immolation",
+     "color": "orange",
+     "icon": "f/135813",
+     "show": "immolation"
+    },
+    {
+     "label": "Ctrl",
+     "value": "Frost",
+     "color": "shaman",
+     "icon": "f/135840",
+     "show": "frost"
+    },
+    {
+     "label": "Alt",
+     "value": "Explosive",
+     "color": "red",
+     "icon": "f/135826",
+     "show": "explosive"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "3 Macros Every Hunter Needs | WoW Forever",
+  "text": "Call your pet off a bad pull, one button that calls, revives or heals your pet, and all four traps on one key. Copy them from our Hunter macro page.",
+  "path": "/macros/hunter/",
+  "tags": [
+   "wow forever hunter",
+   "hunter macros",
+   "wow forever macros",
+   "hunter pet macro",
+   "trap macro",
+   "beast mastery hunter",
+   "marksmanship hunter"
+  ],
+  "comment": "Copy all three Hunter macros, free: https://infinitysims.org/macros/hunter/",
+  "question": "What's the worst thing your pet ever pulled?",
+  "hashtags": [
+   "#Hunter",
+   "#Macros"
+  ]
+ }
+}

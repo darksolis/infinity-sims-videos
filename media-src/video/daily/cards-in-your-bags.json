@@ -1,0 +1,152 @@
+{
+ "slug": "cards-in-your-bags",
+ "music": "chill",
+ "date": "2026-12-30",
+ "topic": "'What do you want us doing for gold?' is one of the week's top forum threads, and the Darkmoon Faire opens January 4. Our own prices, US Normal Alliance, December 16 to 30: Two of Elementals 5.77 to 22.00, Seven 9.00 to 28.00, Ace 33.00 to 75.00; every Elementals card, Ace to Eight, is above 20 on both sides (Horde 23 to 91). Ace of Portals 1.70 (Horde 1.65). Follows darkmoon-decks (December 27), which was about buying a deck; this is about the single cards people already have. Other first lines tried: 'You're carrying 75 gold', 'Check your bags for this card'",
+ "say": "Got this card? It's worth seventy-five gold. That's the Ace of Elementals. But the small ones add up too. Two weeks ago, a Two of Elementals was six gold. Now, it's twenty-two. The Seven went from nine to twenty-eight. In fact, all eight are over twenty gold. The Darkmoon Faire opens January fourth. But read the name first. An Ace of Portals is under two gold. Check your cards, free, at infinity sims dot org.",
+ "captions": [
+  [
+   "seventy-five gold",
+   "75 gold"
+  ],
+  [
+   "two weeks",
+   "2 weeks"
+  ],
+  [
+   "six gold",
+   "6 gold"
+  ],
+  [
+   "twenty-two",
+   "22"
+  ],
+  [
+   "nine to",
+   "9 to"
+  ],
+  [
+   "twenty-eight",
+   "28"
+  ],
+  [
+   "all eight",
+   "all 8"
+  ],
+  [
+   "twenty gold",
+   "20 gold"
+  ],
+  [
+   "january fourth",
+   "January 4"
+  ],
+  [
+   "two gold",
+   "2 gold"
+  ]
+ ],
+ "color": "#b58bff",
+ "art": "raid",
+ "bg": "sim",
+ "credit": "US Normal Alliance, average price, December 16 and 30",
+ "out": "CHECK YOUR CARDS",
+ "out2": "PRICES ARE FREE",
+ "hook": {
+  "img": "/web/public/icons/inv_misc_ticket_tarot_maelstrom_01.webp",
+  "y": 0.6,
+  "say": [
+   "GOT THIS CARD?",
+   "IT'S WORTH 75 GOLD"
+  ],
+  "when": [
+   0.1,
+   "it's worth"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "but the small",
+   "type": "list",
+   "head": "IN 2 WEEKS",
+   "rows": [
+    {
+     "label": "Two of Elementals",
+     "sub": "December 16: 6 gold",
+     "value": "22g",
+     "color": "green",
+     "icon": "inv_misc_ticket_tarot_maelstrom_01",
+     "show": "twenty-two"
+    },
+    {
+     "label": "Seven of Elementals",
+     "sub": "December 16: 9 gold",
+     "value": "28g",
+     "color": "green",
+     "icon": "inv_misc_ticket_tarot_maelstrom_01",
+     "show": "twenty-eight"
+    }
+   ]
+  },
+  {
+   "at": "in fact",
+   "type": "big",
+   "head": "ELEMENTALS CARDS",
+   "icon": "inv_misc_ticket_tarot_maelstrom_01",
+   "credit": "US Normal Alliance and Horde, December 30",
+   "lines": [
+    {
+     "s": "ALL 8",
+     "c": "gold",
+     "show": "all eight"
+    },
+    {
+     "s": "OVER 20 GOLD",
+     "size": 130,
+     "show": "over twenty"
+    }
+   ]
+  },
+  {
+   "at": "but read",
+   "type": "list",
+   "head": "READ THE NAME",
+   "credit": "US Normal Alliance, average price, December 30",
+   "rows": [
+    {
+     "label": "Ace of Elementals",
+     "value": "75g",
+     "color": "green",
+     "icon": "inv_misc_ticket_tarot_maelstrom_01",
+     "show": "+0"
+    },
+    {
+     "label": "Ace of Portals",
+     "value": "1.70g",
+     "color": "red",
+     "icon": "inv_misc_ticket_tarot_twistingnether_01",
+     "show": "under two"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Got This Card? It's Worth 75 Gold | WoW Forever Darkmoon Cards",
+  "text": "What single Darkmoon cards sell for before the Faire opens on January 4. Every Elementals card is above 20 gold, and an Ace of Portals is under 2. Average prices from December 30 on US Normal Alliance; Elementals cards are above 20 gold on Horde too. Prices change every day.",
+  "path": "/market/",
+  "tags": [
+   "wow forever gold",
+   "darkmoon cards",
+   "darkmoon faire",
+   "ace of elementals",
+   "wow forever auction house",
+   "wow forever gold making"
+  ],
+  "comment": "Look up the price of any card, free: https://infinitysims.org/market/",
+  "question": "Which card is sitting in your bags?",
+  "hashtags": [
+   "#DarkmoonFaire",
+   "#WoWGold"
+  ]
+ }
+}

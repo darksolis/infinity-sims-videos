@@ -1,0 +1,145 @@
+{
+ "slug": "enhancement-top-three",
+ "music": "hype",
+ "date": "2027-01-01",
+ "holiday": "new-year",
+ "topic": "Shaman threads keep coming on Blizzard's forums (complete rework, not another nerf) and players expect changes early this year. Our answer: Enhancement is third of 17 in dps-rankings.json (December 28, Phase 2 gear, 3 minutes). Not said: when Blizzard changes Shamans, because only a paraphrased interview has it. Other first lines tried: 'Stop benching your Enhancement Shaman', 'Your raid is wrong about this Shaman'",
+ "say": "Players say this Shaman spec is broken. It's third in damage. In World of Warcraft Forever, we simmed seventeen specs in their best Phase 2 gear. Subtlety Rogue, twelve twenty-five. Arms Warrior, twelve twenty. Then Enhancement, eleven thirty-six. Elemental? Ten oh seven. That's fourteenth. So for raid damage, grab a big axe and go melee. Love casting? You give up about eleven percent. Check your own gear, free, at infinity sims dot org. And remember that when...",
+ "captions": [
+  [
+   "seventeen specs",
+   "17 specs"
+  ],
+  [
+   "phase 2",
+   "Phase 2"
+  ],
+  [
+   "twelve twenty-five",
+   "1,225"
+  ],
+  [
+   "twelve twenty",
+   "1,220"
+  ],
+  [
+   "eleven thirty-six",
+   "1,136"
+  ],
+  [
+   "ten oh seven",
+   "1,007"
+  ],
+  [
+   "fourteenth",
+   "14th"
+  ],
+  [
+   "eleven percent",
+   "11%"
+  ],
+  [
+   "third in",
+   "3rd in"
+  ]
+ ],
+ "color": "shaman",
+ "bg": "sim",
+ "credit": "WoWSims, Dec 28: best in slot, 3 minute boss fight",
+ "out": "SIM YOUR SHAMAN",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:shaman",
+  "say": [
+   "\"IT'S BROKEN\"",
+   "IT'S TOP 3"
+  ],
+  "when": [
+   0.1,
+   "it's third"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "in world",
+   "type": "bars",
+   "head": "17 SPECS SIMMED",
+   "max": 1290,
+   "rows": [
+    {
+     "label": "Subtlety Rogue",
+     "value": 1225,
+     "color": "rogue",
+     "icon": "crest:rogue",
+     "show": "twelve twenty-five"
+    },
+    {
+     "label": "Arms Warrior",
+     "value": 1220,
+     "color": "warrior",
+     "icon": "crest:warrior",
+     "show": "twelve twenty"
+    },
+    {
+     "label": "Enhancement",
+     "value": 1136,
+     "color": "gold",
+     "icon": "crest:shaman",
+     "show": "eleven thirty-six",
+     "hl": "eleven thirty-six"
+    },
+    {
+     "label": "Elemental",
+     "value": 1007,
+     "color": "shaman",
+     "icon": "crest:shaman",
+     "show": "ten oh"
+    }
+   ]
+  },
+  {
+   "at": "so for",
+   "type": "big",
+   "head": "FOR YOUR RAID",
+   "lines": [
+    {
+     "s": "GO MELEE",
+     "c": "gold",
+     "size": 190,
+     "show": "+0.1"
+    },
+    {
+     "s": "ELEMENTAL DOES",
+     "size": 100,
+     "show": "love casting"
+    },
+    {
+     "s": "11% LESS",
+     "c": "red",
+     "size": 190,
+     "show": "eleven percent"
+    }
+   ],
+   "icon": "crest:shaman"
+  }
+ ],
+ "youtube": {
+  "title": "Everyone Says This Shaman Spec Is Broken. It's Top 3 | WoW Forever",
+  "text": "Enhancement Shaman comes third of the 17 damage specs we simmed in Phase 2 best in slot gear: 1,136 DPS on a 3 minute boss fight. Elemental does 1,007 and comes 14th. Simmed December 28 with WoWSims, the open-source simulator. Hunter and Retribution aren't in this ranking.",
+  "path": "/dps-rankings/",
+  "tags": [
+   "wow forever shaman",
+   "enhancement shaman",
+   "elemental shaman",
+   "shaman dps",
+   "wow forever dps ranking",
+   "phase 2"
+  ],
+  "comment": "Every spec ranked, free: https://infinitysims.org/dps-rankings/",
+  "question": "Enhancement or Elemental, what do you raid as?",
+  "hashtags": [
+   "#Shaman",
+   "#DPS"
+  ]
+ }
+}

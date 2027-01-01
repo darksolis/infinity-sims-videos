@@ -1,0 +1,120 @@
+{
+ "slug": "paladin-quest-weapons",
+ "music": "war",
+ "date": "2027-01-01",
+ "holiday": "new-year",
+ "topic": "Best weapon at every level, one class per Short (Director's idea 2; the general one is our biggest ever on Instagram). Retribution weapon threads are on Blizzard's forum too. Numbers: our Retribution leveling weapons page and items/weapon.json: Verigan's Fist 25.7 (levels 21-27), Bonebiter 38.9 (37-43), Whisper 45.9 (48-53). All three quests are Alliance only, so that's said. Other first lines tried: 'Your best hammer isn't in a dungeon', 'Paladins, don't skip this quest'",
+ "say": "Nobody can roll against you for these Paladin weapons. They're quest rewards. Leveling Retribution in WoW Forever, on the Alliance? At twenty-one, get Verigan's Fist from your class quest. At thirty-seven, Bonebiter. That's four Scarlet Monastery bosses. At forty-eight, Whisper, a quest only Paladins get. Each one tops our list at that level, so do those quests first. Horde? Your list is different. Both are free, at infinity sims dot org. So let them fight over loot, because...",
+ "captions": [
+  [
+   "at twenty-one",
+   "at 21"
+  ],
+  [
+   "at thirty-seven",
+   "at 37"
+  ],
+  [
+   "at forty-eight",
+   "at 48"
+  ],
+  [
+   "four scarlet",
+   "4 Scarlet"
+  ]
+ ],
+ "color": "paladin",
+ "bg": "sim",
+ "credit": "Retribution, Alliance. Leveling weapons on infinitysims.org",
+ "out": "EVERY LEVEL, 10 TO 60",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:paladin",
+  "say": [
+   "NOBODY CAN ROLL",
+   "ON YOUR WEAPON"
+  ],
+  "when": [
+   0.1,
+   "against you"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "leveling retribution",
+   "type": "list",
+   "head": "3 QUESTS, 3 WEAPONS",
+   "rows": [
+    {
+     "label": "Verigan's Fist",
+     "sub": "Paladin quest, 25.7 DPS",
+     "value": "21",
+     "color": "green",
+     "icon": "inv_hammer_05",
+     "show": "verigan's"
+    },
+    {
+     "label": "Bonebiter",
+     "sub": "Scarlet Monastery, 38.9 DPS",
+     "value": "37",
+     "color": "gold",
+     "icon": "inv_axe_04",
+     "show": "bonebiter"
+    },
+    {
+     "label": "Whisper",
+     "sub": "Paladin quest, 45.9 DPS",
+     "value": "48",
+     "color": "orange",
+     "icon": "inv_hammer_05",
+     "show": "whisper"
+    }
+   ]
+  },
+  {
+   "at": "each one",
+   "type": "big",
+   "head": "DO THESE FIRST",
+   "lines": [
+    {
+     "s": "#1 ON OUR LIST",
+     "c": "gold",
+     "size": 150,
+     "show": "+0.1"
+    },
+    {
+     "s": "NO LOOT ROLLS",
+     "size": 130,
+     "show": "do those"
+    },
+    {
+     "s": "HORDE: OTHER LIST",
+     "c": "red",
+     "size": 110,
+     "show": "horde"
+    }
+   ],
+   "icon": "inv_hammer_05"
+  }
+ ],
+ "youtube": {
+  "title": "3 Paladin Weapons Nobody Can Roll On | WoW Forever Leveling",
+  "text": "Three quest rewards that top our Retribution leveling list on the Alliance: Verigan's Fist at 21 (The Test of Righteousness), Bonebiter at 37 (In the Name of the Light) and Whisper at 48 (The Price of Hope). Horde Paladins have a different list on the same page.",
+  "path": "/paladin/retribution/leveling-weapons/",
+  "tags": [
+   "wow forever paladin",
+   "retribution paladin",
+   "paladin leveling",
+   "verigan's fist",
+   "bonebiter",
+   "leveling weapons",
+   "wow forever leveling"
+  ],
+  "comment": "The weapon to chase at every level for Retribution, free: https://infinitysims.org/paladin/retribution/leveling-weapons/",
+  "question": "Did you finish the Test of Righteousness?",
+  "hashtags": [
+   "#Paladin",
+   "#Leveling"
+  ]
+ }
+}

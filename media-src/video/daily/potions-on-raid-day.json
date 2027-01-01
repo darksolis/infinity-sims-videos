@@ -1,0 +1,166 @@
+{
+ "slug": "potions-on-raid-day",
+ "music": "tavern",
+ "date": "2026-12-29",
+ "topic": "US raid reset is Tuesday, and what players grumble about on the forums is what raiding costs. Our own daily prices on US Normal Alliance, Saturday against Tuesday: Flask of Supreme Power 30.00 to 32.40 (Dec 5 to 8), 24.90 to 36.40 (12 to 15), 19.94 to 19.75 (19 to 22), 14.43 to 17.71 (26 to 29). US Normal Horde shows the same pattern (+20, +47, -1, +28%). Tuesday Dec 29 is that day's price early in the morning. Other titles tried: 'Your potions doubled since Saturday', 'Buying before raid? You're late'",
+ "say": "Stop buying potions on raid day. On Saturday, a Major Mana Potion cost fifty silver. By Tuesday, ninety-four. Elixir of the Mongoose went from twenty-nine silver to forty. And one Flask of Supreme Power, from fourteen gold to almost eighteen. It's not just this week. That flask went up from Saturday to Tuesday in three of the last four weeks. So next time, look on Saturday. See what your raid kit costs, free, at infinity sims dot org.",
+ "captions": [
+  [
+   "fifty silver",
+   "50 silver"
+  ],
+  [
+   "ninety-four",
+   "94"
+  ],
+  [
+   "twenty-nine silver",
+   "29 silver"
+  ],
+  [
+   "forty",
+   "40"
+  ],
+  [
+   "fourteen gold",
+   "14 gold"
+  ],
+  [
+   "eighteen",
+   "18"
+  ],
+  [
+   "three of",
+   "3 of"
+  ],
+  [
+   "four weeks",
+   "4 weeks"
+  ]
+ ],
+ "color": "#ffcf6b",
+ "art": "raid",
+ "bg": "map",
+ "credit": "US Normal Alliance, Dec 26 and early Dec 29",
+ "out": "PRICE YOUR RAID KIT",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "item:Major Mana Potion",
+  "say": [
+   "STOP BUYING POTIONS",
+   "ON RAID DAY"
+  ],
+  "when": [
+   0.1,
+   "on raid"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "on saturday",
+   "type": "list",
+   "head": "SATURDAY TO TUESDAY",
+   "rows": [
+    {
+     "label": "Major Mana Potion",
+     "sub": "Saturday: 50 silver",
+     "value": "94s",
+     "color": "red",
+     "icon": "item:Major Mana Potion",
+     "show": "ninety-four"
+    },
+    {
+     "label": "Elixir of the Mongoose",
+     "sub": "Saturday: 29 silver",
+     "value": "40s",
+     "color": "red",
+     "icon": "item:Elixir of the Mongoose",
+     "show": "to forty"
+    },
+    {
+     "label": "Flask of Supreme Power",
+     "sub": "Saturday: 14.43 gold",
+     "value": "17.71g",
+     "color": "red",
+     "icon": "item:Flask of Supreme Power",
+     "show": "eighteen"
+    }
+   ]
+  },
+  {
+   "at": "it's not just",
+   "type": "list",
+   "head": "FLASK, SAT TO TUE",
+   "credit": "Flask of Supreme Power, US Normal Alliance",
+   "rows": [
+    {
+     "label": "Dec 5 to 8",
+     "value": "+8%",
+     "color": "red",
+     "icon": "item:Flask of Supreme Power",
+     "show": "that flask"
+    },
+    {
+     "label": "Dec 12 to 15",
+     "value": "+46%",
+     "color": "red",
+     "icon": "item:Flask of Supreme Power",
+     "show": "went up"
+    },
+    {
+     "label": "Dec 19 to 22",
+     "value": "-1%",
+     "color": "green",
+     "icon": "item:Flask of Supreme Power",
+     "show": "to tuesday"
+    },
+    {
+     "label": "Dec 26 to 29",
+     "value": "+23%",
+     "color": "red",
+     "icon": "item:Flask of Supreme Power",
+     "show": "three of"
+    }
+   ]
+  },
+  {
+   "at": "so next time",
+   "type": "big",
+   "head": "DO THIS",
+   "icon": "item:Flask of Supreme Power",
+   "credit": "3 of the last 4 weeks. Prices can change",
+   "lines": [
+    {
+     "s": "SHOP SATURDAY",
+     "c": "green",
+     "show": "look on"
+    },
+    {
+     "s": "NOT RAID DAY",
+     "size": 120,
+     "show": "on saturday#2"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Stop Buying Raid Potions on Raid Day | WoW Forever",
+  "text": "What raid potions and flasks cost on Saturday against Tuesday, from our daily auction house prices on US Normal Alliance. Horde shows the same pattern. The flask went up in three of the last four weeks, and stayed flat in the other one. Tuesday December 29 is the price early that morning.",
+  "path": "/market/?tab=stock",
+  "tags": [
+   "wow forever auction house",
+   "wow forever gold",
+   "wow forever flask",
+   "major mana potion",
+   "wow forever consumables",
+   "raid consumables",
+   "wow forever prices"
+  ],
+  "comment": "See what your raid kit costs on your own auction house, free: https://infinitysims.org/market/?tab=stock",
+  "question": "What day do you buy your raid potions?",
+  "hashtags": [
+   "#AuctionHouse",
+   "#WoWGold"
+  ]
+ }
+}

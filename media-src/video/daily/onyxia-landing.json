@@ -1,0 +1,110 @@
+{
+ "slug": "onyxia-landing",
+ "music": "war",
+ "date": "2026-12-30",
+ "topic": "Board: more raid bosses and mistakes that wipe a raid. Our Onyxia guide was corrected December 29: hold damage when she lands, one tank on the whelps, no trinket on the fear. All facts from config/raid-guides/onyxias-lair.json. Other first lines tried: 'Your trinket just killed the raid', 'She lands. You die. Here's why'",
+ "say": "Onyxia just landed. Stop hitting her. Your tank doesn't have her yet, so she can turn on you. Wait until she's back on the wall. Next, the whelps. A big pack runs in as she lands. One tank grabs them. Everyone else, kill them first. Then she roars, and lava bursts from the floor. Stand between the cracks. And don't trinket that fear. She'll turn on whoever isn't feared. Full fight guide, free, at infinity sims dot org.",
+ "captions": [],
+ "color": "#ff7a2a",
+ "art": "raid",
+ "bg": "map",
+ "credit": "Onyxia guide on infinitysims.org, December 29",
+ "out": "FULL FIGHT GUIDE",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "/media-src/video/daily/img/onyxia.webp",
+  "y": 0.66,
+  "dark": 0.12,
+  "say": [
+   "SHE JUST LANDED",
+   "STOP HITTING HER"
+  ],
+  "when": [
+   0.1,
+   "stop hitting"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "your tank",
+   "type": "list",
+   "head": "WHEN SHE LANDS",
+   "rows": [
+    {
+     "label": "Hold damage",
+     "sub": "until she's on the wall",
+     "value": "1st",
+     "color": "red",
+     "icon": "inv_misc_head_dragon_01",
+     "show": "wait until"
+    },
+    {
+     "label": "Grab the whelps",
+     "sub": "one tank takes the pack",
+     "value": "2nd",
+     "color": "gold",
+     "icon": "inv_misc_head_dragon_black",
+     "show": "one tank"
+    },
+    {
+     "label": "Kill the whelps",
+     "sub": "before you hit her",
+     "value": "3rd",
+     "color": "green",
+     "icon": "spell_fire_selfdestruct",
+     "show": "kill them"
+    }
+   ]
+  },
+  {
+   "at": "then she",
+   "type": "list",
+   "head": "WHEN SHE ROARS",
+   "rows": [
+    {
+     "label": "Lava erupts",
+     "sub": "3,780 Fire damage",
+     "value": "MOVE",
+     "color": "red",
+     "icon": "spell_shaman_lavaburst",
+     "show": "lava bursts"
+    },
+    {
+     "label": "Stand between",
+     "sub": "away from the cracks",
+     "value": "SAFE",
+     "color": "green",
+     "icon": "spell_fire_volcano",
+     "show": "stand between"
+    },
+    {
+     "label": "Trinket the fear",
+     "sub": "she turns on you",
+     "value": "NO",
+     "color": "red",
+     "icon": "spell_shadow_possession",
+     "show": "don't trinket"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Onyxia Just Landed? Stop Hitting Her! | WoW Forever",
+  "text": "What to do when Onyxia lands at 40%: hold damage until the tank has her back on the wall, let one tank grab the whelps, stand between the lava cracks, and don't use a trinket on the fear.",
+  "path": "/raid-guides/onyxias-lair/onyxia/",
+  "tags": [
+   "wow forever onyxia",
+   "onyxia guide",
+   "onyxia phase 3",
+   "onyxia's lair",
+   "wow forever raid",
+   "onyxia whelps"
+  ],
+  "comment": "Full Onyxia guide with a 3D map, free: https://infinitysims.org/raid-guides/onyxias-lair/onyxia/",
+  "question": "What wipes your raid on Onyxia?",
+  "hashtags": [
+   "#Onyxia",
+   "#RaidGuide"
+  ]
+ }
+}

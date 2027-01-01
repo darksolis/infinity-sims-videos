@@ -1,0 +1,142 @@
+{
+ "slug": "healer-mouseover",
+ "music": "heist",
+ "date": "2026-12-31",
+ "topic": "Healers and dungeon groups fill this week's forum top list (healers and water, healing for gold, getting kicked), and macros keep bringing subscribers. Macros priest-173, priest-176 and priest-178 in macros.json. Told as before and after instead of a list of three. Other first lines tried: 'Healers, stop clicking your tank', 'You heal with three clicks. You need one'",
+ "say": "Your tank died while you were clicking. Healing the slow way is three steps. Friend, heal, boss again. With this macro, it's one. Point your mouse at a friend, and press Renew. You never lose the boss. The next one doesn't even need a mouse. It heals whoever the boss is looking at. Already use a healing addon? Then you only need the second one. Priest, Druid, Shaman and Paladin, copy them free at infinity sims dot org. Do it before...",
+ "captions": [
+  [
+   "three steps",
+   "3 steps"
+  ],
+  [
+   "it's one",
+   "it's 1"
+  ],
+  [
+   "second one",
+   "2nd one"
+  ]
+ ],
+ "color": "priest",
+ "bg": "sim",
+ "credit": "Mouseover Renew, Priest macros on infinitysims.org",
+ "out": "COPY THE MACROS",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:priest",
+  "say": [
+   "YOUR TANK DIED",
+   "WHILE YOU CLICKED"
+  ],
+  "when": [
+   0.1,
+   "while you"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "healing the",
+   "type": "versus",
+   "head": "STEPS TO HEAL A FRIEND",
+   "a": {
+    "label": "CLICKING",
+    "sub": "friend, heal, boss",
+    "value": 3,
+    "color": "red",
+    "icon": "f/135907",
+    "show": "three steps"
+   },
+   "b": {
+    "label": "MOUSEOVER",
+    "sub": "point and press",
+    "value": 1,
+    "color": "green",
+    "icon": "f/135953",
+    "show": "it's one"
+   }
+  },
+  {
+   "at": "the next",
+   "type": "big",
+   "head": "MACRO 2",
+   "credit": "Target the boss first. Heal your target's target, on infinitysims.org",
+   "icon": "f/135907",
+   "lines": [
+    {
+     "s": "NO MOUSE NEEDED",
+     "c": "green",
+     "size": 110,
+     "show": "+0.1"
+    },
+    {
+     "s": "HEALS WHOEVER",
+     "size": 120,
+     "show": "it heals"
+    },
+    {
+     "s": "THE BOSS IS ON",
+     "c": "gold",
+     "size": 130,
+     "show": "the boss is"
+    }
+   ]
+  },
+  {
+   "at": "priest druid",
+   "type": "list",
+   "head": "PICK YOUR HEALER",
+   "credit": "Healer macros on infinitysims.org",
+   "rows": [
+    {
+     "label": "Priest",
+     "value": "FREE",
+     "color": "priest",
+     "icon": "crest:priest",
+     "show": "+0"
+    },
+    {
+     "label": "Druid",
+     "value": "FREE",
+     "color": "druid",
+     "icon": "crest:druid",
+     "show": "druid"
+    },
+    {
+     "label": "Shaman",
+     "value": "FREE",
+     "color": "shaman",
+     "icon": "crest:shaman",
+     "show": "shaman"
+    },
+    {
+     "label": "Paladin",
+     "value": "FREE",
+     "color": "paladin",
+     "icon": "crest:paladin",
+     "show": "paladin"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Your Tank Died While You Were Clicking | WoW Forever Healer Macros",
+  "text": "A mouseover macro heals the friend under your mouse and keeps the boss as your target. The second one heals whoever the boss is targeting, with no mouse at all. Shown on a Priest; Druid, Shaman and Paladin have mouseover heals on our macro pages too.",
+  "path": "/macros/priest/",
+  "tags": [
+   "wow forever healer",
+   "mouseover macro",
+   "healing macro",
+   "priest macros",
+   "wow forever macros",
+   "wow forever priest",
+   "healer tips"
+  ],
+  "comment": "Healer macros to copy, free: https://infinitysims.org/macros/priest/",
+  "question": "Do you heal with mouseover, or do you still click?",
+  "hashtags": [
+   "#Healer",
+   "#Macros"
+  ]
+ }
+}

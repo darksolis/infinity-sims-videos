@@ -1,0 +1,152 @@
+{
+ "slug": "warlock-top-spec",
+ "music": "dread",
+ "date": "2026-12-31",
+ "topic": "Players ask when Warlocks get their turn after the Mage buffs, and Blizzard said more class changes are expected in January. Numbers: dps-rankings.json (December 28, Human, 3 minutes, both phases) and race-rankings.json (60 seconds: Affliction 1,189, Demonology 1,150). Other first lines tried: 'Warlocks, your demon just got benched', 'New raid gear changed the best Warlock'",
+ "say": "Demonology isn't the best Warlock spec anymore. In launch gear, it won our WoW Forever sims. Ten thirty-two, to Affliction's ten twenty-one. Now put on new raid gear. Affliction, eleven twelve. Demonology, ten ninety-two. Destruction came last both times. But look, it's only two percent. So if you love your demon, keep it. Destruction for raids? Rethink that. It's six percent behind. Sim your own Warlock free at infinity sims dot org. Then tell your raid...",
+ "captions": [
+  [
+   "ten thirty-two",
+   "1,032"
+  ],
+  [
+   "ten twenty-one",
+   "1,021"
+  ],
+  [
+   "eleven twelve",
+   "1,112"
+  ],
+  [
+   "ten ninety-two",
+   "1,092"
+  ],
+  [
+   "two percent",
+   "2%"
+  ],
+  [
+   "six percent",
+   "6%"
+  ]
+ ],
+ "color": "warlock",
+ "bg": "sim",
+ "credit": "WoWSims, Dec 28: best in slot, 3 minute boss fight",
+ "out": "SIM YOUR WARLOCK",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:warlock",
+  "say": [
+   "DEMONOLOGY LOST",
+   "THE TOP SPOT"
+  ],
+  "when": [
+   0.1,
+   "the best"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "in launch",
+   "type": "bars",
+   "head": "LAUNCH GEAR",
+   "max": 1160,
+   "rows": [
+    {
+     "label": "Demonology",
+     "value": 1032,
+     "color": "gold",
+     "icon": "spell_shadow_metamorphosis",
+     "show": "ten thirty-two"
+    },
+    {
+     "label": "Affliction",
+     "value": 1021,
+     "color": "warlock",
+     "icon": "spell_shadow_deathcoil",
+     "show": "ten twenty-one"
+    },
+    {
+     "label": "Destruction",
+     "value": 995,
+     "color": "#8f97aa",
+     "icon": "spell_shadow_rainoffire",
+     "show": "ten twenty-one"
+    }
+   ]
+  },
+  {
+   "at": "now put",
+   "type": "bars",
+   "head": "NEW RAID GEAR",
+   "max": 1160,
+   "rows": [
+    {
+     "label": "Affliction",
+     "value": 1112,
+     "color": "gold",
+     "icon": "spell_shadow_deathcoil",
+     "show": "eleven twelve"
+    },
+    {
+     "label": "Demonology",
+     "value": 1092,
+     "color": "warlock",
+     "icon": "spell_shadow_metamorphosis",
+     "show": "ten ninety-two"
+    },
+    {
+     "label": "Destruction",
+     "value": 1043,
+     "color": "#8f97aa",
+     "icon": "spell_shadow_rainoffire",
+     "show": "destruction came"
+    }
+   ]
+  },
+  {
+   "at": "but look",
+   "type": "list",
+   "head": "BEHIND AFFLICTION",
+   "rows": [
+    {
+     "label": "Demonology",
+     "sub": "keep your demon",
+     "value": "-2%",
+     "color": "green",
+     "icon": "spell_shadow_metamorphosis",
+     "show": "two percent"
+    },
+    {
+     "label": "Destruction",
+     "sub": "rethink it for raids",
+     "value": "-6%",
+     "color": "red",
+     "icon": "spell_shadow_rainoffire",
+     "show": "six percent"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Demonology Isn't the Best Warlock Anymore | WoW Forever Phase 2",
+  "text": "All three Warlock specs in their best gear on a 3 minute boss fight, launch gear against Phase 2 raid gear. Demonology led at launch, Affliction leads now, and the gap is about 2%. Simmed December 28 with WoWSims, the open-source simulator.",
+  "path": "/dps-rankings/",
+  "tags": [
+   "wow forever warlock",
+   "affliction warlock",
+   "demonology warlock",
+   "destruction warlock",
+   "warlock dps",
+   "best warlock spec",
+   "phase 2"
+  ],
+  "comment": "Every spec ranked, free: https://infinitysims.org/dps-rankings/",
+  "question": "Affliction, Demonology or Destruction, what do you raid as?",
+  "hashtags": [
+   "#Warlock",
+   "#DPS"
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "hunter-library-bow",
+ "music": "tavern",
+ "date": "2026-12-31",
+ "topic": "Hunters are the loudest class on Blizzard's forum again (ammo, mana, 'an awful experience to play'), and leveling weapons is our most watched Short on Instagram. Numbers: items/ranged.json (23.8 DPS, next best dungeon bow at 40 is Baelog's Shortbow, 22.9) and our leveling weapons page. Not said: 'nothing hits harder', because Bow of Searing Arrows (25.2, level 37) is in the game data without a source. Other first lines tried: 'Your pet isn't the problem, your bow is', 'Stop farming Uldaman for a bow'",
+ "say": "Your level forty bow is in a library. Hunters in WoW Forever can hand in old books they find. Twenty-five books, and you pick Truthseeker's Bow. Twenty-three point eight DPS, plus seven agility. That beats every dungeon bow you can use at forty. Before it, Venomstrike in Wailing Caverns, at nineteen. After it, Blackcrow, in Blackrock Spire, at fifty-five. Skip the small upgrades in between. Every step, free, at infinity sims dot org. So go read, because...",
+ "captions": [
+  [
+   "level forty",
+   "level 40"
+  ],
+  [
+   "twenty-five books",
+   "25 books"
+  ],
+  [
+   "twenty-three point eight",
+   "23.8"
+  ],
+  [
+   "plus seven agility",
+   "+7 Agility"
+  ],
+  [
+   "at forty",
+   "at 40"
+  ],
+  [
+   "at nineteen",
+   "at 19"
+  ],
+  [
+   "at fifty-five",
+   "at 55"
+  ]
+ ],
+ "color": "hunter",
+ "bg": "sim",
+ "credit": "Game data and leveling weapons list on infinitysims.org",
+ "out": "EVERY LEVEL, 10 TO 60",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:hunter",
+  "say": [
+   "YOUR LEVEL 40 BOW",
+   "IS IN A LIBRARY"
+  ],
+  "when": [
+   0.1,
+   "is in a"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "hunters in",
+   "type": "big",
+   "head": "THE LIBRARY TRICK",
+   "icon": "inv_misc_book_09",
+   "lines": [
+    {
+     "s": "HAND IN OLD BOOKS",
+     "size": 110,
+     "show": "+0.1"
+    },
+    {
+     "s": "25 BOOKS",
+     "c": "gold",
+     "size": 190,
+     "show": "twenty-five books"
+    },
+    {
+     "s": "= A FREE BOW",
+     "size": 120,
+     "show": "you pick"
+    }
+   ]
+  },
+  {
+   "at": "twenty-three",
+   "type": "list",
+   "head": "3 BOWS TO CHASE",
+   "rows": [
+    {
+     "label": "Venomstrike",
+     "sub": "Wailing Caverns, 12.3 DPS",
+     "value": "19",
+     "color": "green",
+     "icon": "inv_weapon_bow_10",
+     "show": "venomstrike"
+    },
+    {
+     "label": "Truthseeker's",
+     "sub": "25 books, 23.8 DPS",
+     "value": "40",
+     "color": "gold",
+     "icon": "f/135489",
+     "show": "+0.1"
+    },
+    {
+     "label": "Blackcrow",
+     "sub": "Blackrock Spire, 30.4 DPS",
+     "value": "55",
+     "color": "orange",
+     "icon": "inv_weapon_crossbow_04",
+     "show": "blackcrow"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Your Level 40 Bow Is in a Library | WoW Forever Hunter Leveling",
+  "text": "Hand in 25 library books and you can pick Truthseeker's Bow: 23.8 DPS and 7 Agility at level 40, more than any dungeon bow you can use at that level. Plus the bow to get before it and the one after.",
+  "path": "/hunter/beast-mastery/leveling-weapons/",
+  "tags": [
+   "wow forever hunter",
+   "hunter leveling",
+   "truthseeker's bow",
+   "library books",
+   "best bow",
+   "leveling weapons",
+   "wow forever leveling"
+  ],
+  "comment": "The weapon to chase at every level, for every Hunter spec, free: https://infinitysims.org/hunter/beast-mastery/leveling-weapons/",
+  "question": "How many library books have you found?",
+  "hashtags": [
+   "#Hunter",
+   "#Leveling"
+  ]
+ }
+}

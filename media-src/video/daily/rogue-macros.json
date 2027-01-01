@@ -1,0 +1,146 @@
+{
+ "slug": "rogue-macros",
+ "music": "heist",
+ "date": "2026-12-29",
+ "topic": "Three macros every Rogue needs: the macro Short is our most watched on YouTube (2,630), and the Director's board asks for one per class. Macros rogue-161, rogue-167 and rogue-171 in macros.json",
+ "say": "Rogues, you're breaking your own Vanish. One extra swing can put you right back in the fight. This macro stops your attack first. Then you vanish. Number two, Stealth. Press it twice, and it turns off. With this one, spam it. It stays on. Number three, four finishers on one key. Eviscerate normally. Hold shift, Slice and Dice. Control, Rupture. Alt, Kidney Shot. Copy all three, free, at infinity sims dot org.",
+ "captions": [
+  [
+   "number two",
+   "Number 2"
+  ],
+  [
+   "number three",
+   "Number 3"
+  ],
+  [
+   "four finishers",
+   "4 finishers"
+  ],
+  [
+   "one key",
+   "1 key"
+  ]
+ ],
+ "color": "rogue",
+ "bg": "sim",
+ "credit": "Kidney Shot needs level 30",
+ "out": "COPY ALL THREE",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:rogue",
+  "say": [
+   "YOU'RE BREAKING",
+   "YOUR OWN VANISH"
+  ],
+  "when": [
+   0.1,
+   "your own"
+  ]
+ },
+ "scenes": [
+  {
+   "at": "this macro",
+   "type": "list",
+   "head": "1 KEY: VANISH",
+   "credit": "Rogue macros on infinitysims.org",
+   "rows": [
+    {
+     "label": "Stop attacking",
+     "sub": "no extra swing",
+     "value": "1st",
+     "color": "gold",
+     "icon": "f/132349",
+     "show": "stops your"
+    },
+    {
+     "label": "Vanish",
+     "sub": "same key press",
+     "value": "2nd",
+     "color": "rogue",
+     "icon": "f/132331",
+     "show": "you vanish"
+    }
+   ]
+  },
+  {
+   "at": "number two",
+   "type": "list",
+   "head": "1 KEY: STEALTH",
+   "credit": "Rogue macros on infinitysims.org",
+   "rows": [
+    {
+     "label": "Normal button",
+     "sub": "pressed twice",
+     "value": "Turns off",
+     "color": "red",
+     "icon": "f/132320",
+     "show": "it turns"
+    },
+    {
+     "label": "This macro",
+     "sub": "pressed 10 times",
+     "value": "Stays on",
+     "color": "green",
+     "icon": "f/132320",
+     "show": "it stays"
+    }
+   ]
+  },
+  {
+   "at": "number three",
+   "type": "list",
+   "head": "1 KEY: 4 FINISHERS",
+   "rows": [
+    {
+     "label": "Press",
+     "value": "Eviscerate",
+     "color": "rogue",
+     "icon": "f/132292",
+     "show": "eviscerate"
+    },
+    {
+     "label": "Shift",
+     "value": "Slice and Dice",
+     "color": "gold",
+     "icon": "f/132306",
+     "show": "slice"
+    },
+    {
+     "label": "Ctrl",
+     "value": "Rupture",
+     "color": "red",
+     "icon": "f/132302",
+     "show": "rupture"
+    },
+    {
+     "label": "Alt",
+     "value": "Kidney Shot",
+     "color": "orange",
+     "icon": "f/132298",
+     "show": "kidney"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "3 Macros Every Rogue Needs | WoW Forever",
+  "text": "Vanish that stops your attack first, Stealth you can spam without turning it off, and four finishers on one key. Copy them from our Rogue macro page.",
+  "path": "/macros/rogue/",
+  "tags": [
+   "wow forever rogue",
+   "rogue macros",
+   "wow forever macros",
+   "vanish macro",
+   "stealth macro",
+   "combat rogue",
+   "subtlety rogue"
+  ],
+  "comment": "Copy all three Rogue macros, free: https://infinitysims.org/macros/rogue/",
+  "question": "Which macro can't you play without?",
+  "hashtags": [
+   "#Rogue",
+   "#Macros"
+  ]
+ }
+}
