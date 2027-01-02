@@ -116,5 +116,31 @@
    "#Paladin",
    "#Leveling"
   ]
+ },
+ "stage": {
+  "type": "levels",
+  "spans": [
+   {
+    "from": 21,
+    "to": 27,
+    "icon": "inv_hammer_05",
+    "color": "green",
+    "show": "verigan's"
+   },
+   {
+    "from": 37,
+    "to": 43,
+    "icon": "inv_axe_04",
+    "color": "gold",
+    "show": "bonebiter"
+   },
+   {
+    "from": 48,
+    "to": 53,
+    "icon": "inv_hammer_05",
+    "color": "orange",
+    "show": "whisper"
+   }
+  ]
  }
 }

@@ -148,5 +148,27 @@
    "#Warlock",
    "#DPS"
   ]
+ },
+ "stage": {
+  "type": "emblem",
+  "img": "spec:warlock-demonology",
+  "swap": [
+   {
+    "img": "spec:warlock-affliction",
+    "at": "to affliction's"
+   },
+   {
+    "img": "spec:warlock-destruction",
+    "at": "destruction came"
+   },
+   {
+    "img": "spec:warlock-demonology",
+    "at": "so if"
+   },
+   {
+    "img": "spec:warlock-destruction",
+    "at": "destruction for"
+   }
+  ]
  }
 }

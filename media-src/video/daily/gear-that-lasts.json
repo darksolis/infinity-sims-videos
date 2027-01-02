@@ -1,0 +1,68 @@
+{
+ "slug": "gear-that-lasts",
+ "music": "tavern",
+ "date": "2027-01-02",
+ "holiday": "new-year",
+ "topic": "Leveling Gear is new on the site (D293) and the owner said yes to a Short about it on January 1. Leveling weapons is our biggest Short ever on Instagram, so this is the same itch for every other slot, told through one class. Numbers: infinitysims.org/warrior/arms/leveling-gear/ on January 1, the same for both sides: Oathbound Bracers 34-54 (21 levels), Ironspine's Eye 34-48 (15), Raging Berserker's Helm 37-50 (14); an Arms armor piece or ring lasts about 7 levels on average. Check those on the page again before recording. Ranked by our stat weights, so it's 'top of our list', not 'the best in the game'. Left out: Earthen Silk Slippers (31-59 for casters), because their spell damage in our data is wrong. Other first lines tried: 'Stop replacing your gear every five levels', 'One boss fixes your wrists until fifty-five'",
+ "say": "You'll wear these bracers for twenty-one levels. Arms Warriors in WoW Forever, most of your gear lasts about seven. But Oathbound Bracers, from the Drowned City, top our list from thirty-four to fifty-four. Ironspine's Eye, a ring in Scarlet Monastery, lasts fifteen. And Herod's helm lasts fourteen. So farm those three, and skip the tiny upgrades in between. Other class? Yours is on there too. Every slot, free, at infinity sims dot org. And stop looking for new wrists, because...",
+ "captions": [
+  ["twenty-one levels", "21 levels"],
+  ["about seven", "about 7"],
+  ["from thirty-four", "from 34"],
+  ["to fifty-four", "to 54"],
+  ["lasts fifteen", "lasts 15"],
+  ["lasts fourteen", "lasts 14"]
+ ],
+ "color": "warrior",
+ "bg": "sim",
+ "credit": "Arms Warrior. Leveling gear list on infinitysims.org",
+ "out": "EVERY SLOT, 10 TO 60",
+ "out2": "IT'S FREE",
+ "hook": {
+  "img": "card:warrior",
+  "icon": "f/132611",
+  "say": ["SAME BRACERS", "FOR 21 LEVELS"],
+  "when": [0.1, "for twenty-one"]
+ },
+ "stage": {
+  "type": "levels",
+  "spans": [
+   { "from": 34, "to": 54, "icon": "f/132611", "color": "gold", "show": "oathbound" },
+   { "from": 34, "to": 48, "icon": "inv_jewelry_ring_04", "color": "green", "show": "ironspine's" },
+   { "from": 37, "to": 50, "icon": "inv_helmet_25", "color": "orange", "show": "herod's" }
+  ]
+ },
+ "scenes": [
+  {
+   "at": "most of",
+   "type": "bars",
+   "head": "LEVELS YOU KEEP IT",
+   "rows": [
+    { "label": "Most Gear", "value": 7, "text": "7", "color": "red", "icon": "inv_chest_chain_05", "show": "about seven" },
+    { "label": "Oathbound Bracers", "value": 21, "text": "21", "color": "gold", "icon": "f/132611", "show": "oathbound" },
+    { "label": "Ironspine's Eye", "value": 15, "text": "15", "color": "green", "icon": "inv_jewelry_ring_04", "show": "ironspine's" },
+    { "label": "Herod's Helm", "value": 14, "text": "14", "color": "orange", "icon": "inv_helmet_25", "show": "herod's" }
+   ]
+  },
+  {
+   "at": "so farm",
+   "type": "big",
+   "head": "WHAT TO DO",
+   "icon": "f/132611",
+   "lines": [
+    { "s": "FARM THOSE 3", "c": "gold", "size": 150, "show": "+0.1" },
+    { "s": "SKIP TINY UPGRADES", "size": 110, "show": "skip the" },
+    { "s": "EVERY CLASS HAS A LIST", "c": "green", "size": 90, "show": "other class" }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "These Bracers Last 21 Levels | WoW Forever Warrior Leveling Gear",
+  "text": "Most leveling gear is gone in about seven levels. Three pieces stay at the top of our Arms Warrior list far longer: Oathbound Bracers from The Drowned City (34 to 54), Ironspine's Eye (34 to 48) and Raging Berserker's Helm from Herod (37 to 50), both in Scarlet Monastery. Ranked by our sim's stat weights. Every other class and slot is on the site too.",
+  "path": "/warrior/arms/leveling-gear/",
+  "tags": ["wow forever warrior", "arms warrior", "warrior leveling", "leveling gear", "scarlet monastery", "drowned city", "wow forever leveling"],
+  "comment": "What to chase in every slot from 10 to 60, for every spec, free: https://infinitysims.org/leveling-gear/",
+  "question": "Which piece did you wear the longest?",
+  "hashtags": ["#Warrior", "#Leveling"]
+ }
+}

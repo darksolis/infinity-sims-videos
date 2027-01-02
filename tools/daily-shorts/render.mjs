@@ -1,13 +1,10 @@
 // node tools/daily-shorts/render.mjs <slug> <out-dir> [stills]    draws one daily Short (daily.js); finish.py adds the sound
-import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, execFileSync } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { spawn } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
 const [slug, out, mode] = process.argv.slice(2), ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..'), { chromium } = createRequire(path.join(ROOT, 'web/package.json'))('playwright'), local = '/opt/pw-browsers/chromium_headless_shell', T = Date.now(); fs.mkdirSync(out, { recursive: true });
-// The loop at the bottom (D271): "art" in the topic file, or the class it's about, or the raid. "none" leaves it out.
-const S = JSON.parse(fs.readFileSync(path.join(ROOT, `media-src/video/daily/${slug}.json`))), LOOPS = path.join(ROOT, 'media-src/video/daily/loops'), art = S.art ?? (fs.existsSync(path.join(LOOPS, `${S.color}.mp4`)) ? S.color : 'raid'), artDir = path.join(path.resolve(out), `art-${slug}`);
-let artN = 0; if (art !== 'none') { fs.rmSync(artDir, { recursive: true, force: true }); fs.mkdirSync(artDir); execFileSync('ffmpeg', ['-v', 'error', '-i', path.join(LOOPS, `${art}.mp4`), '-q:v', '2', path.join(artDir, '%03d.jpg')]); artN = fs.readdirSync(artDir).length; }
 const TYPE = { '.jpg': 'image/jpeg', '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
-const srv = http.createServer((q, r) => { const u = decodeURIComponent(new URL(q.url, 'http://x').pathname), f = u.startsWith('/art/') ? path.join(artDir, path.basename(u)) : path.join(ROOT, u); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPE[path.extname(f)] ?? 'application/octet-stream' }); r.end(e ? '' : d); }); }); await new Promise(r => srv.listen(0, '127.0.0.1', r));
+const srv = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(new URL(q.url, 'http://x').pathname)); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPE[path.extname(f)] ?? 'application/octet-stream' }); r.end(e ? '' : d); }); }); await new Promise(r => srv.listen(0, '127.0.0.1', r));
 const b = await chromium.launch(fs.existsSync(local) ? { executablePath: fs.realpathSync(local) } : {}), p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => { console.error(`${slug}: ${e.message}`); process.exit(1); });
-await p.goto(`http://127.0.0.1:${srv.address().port}/tools/daily-shorts/daily.html?short=${slug}&art=${artN}`); await p.waitForFunction(() => !!window.film, null, { timeout: 60000 });
+await p.goto(`http://127.0.0.1:${srv.address().port}/tools/daily-shorts/daily.html?short=${slug}`); await p.waitForFunction(() => !!window.film, null, { timeout: 60000 });
 const info = await p.evaluate(() => film.info), shot = async f => Buffer.from((await p.evaluate(f => film.frame(f), f)).slice(23), 'base64');
 if (mode === 'stills') { // the fullest moment of the hook, of every scene and of the end
   const e = info.segs[2].t0, times = [info.scenes[0] - .15, ...info.scenes.map(t => t + .9), ...info.scenes.map((t, i) => (info.scenes[i + 1] ?? e) - .15), info.total - .4]; for (const [i, t] of times.entries()) fs.writeFileSync(`${out}/${slug}-${String(i).padStart(2, '0')}.jpg`, await shot(Math.round(t * 30))); console.log(slug, info.total.toFixed(1), 's', times.length, 'stills');
@@ -17,4 +14,4 @@ if (mode === 'stills') { // the fullest moment of the hook, of every scene and o
   for (let f = 0; f < info.frames; f++) if (!ff.stdin.write(await shot(f))) await new Promise(r => ff.stdin.once('drain', r));
   ff.stdin.end(); await done; fs.renameSync(`${out}/short.tmp.mp4`, `${out}/short-00.mp4`); console.log(slug, info.frames, 'frames', Math.round((Date.now() - T) / 1000), 's');
 }
-await b.close(); srv.close(); fs.rmSync(artDir, { recursive: true, force: true });
+await b.close(); srv.close();

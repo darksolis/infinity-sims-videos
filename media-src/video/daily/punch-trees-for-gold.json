@@ -37,7 +37,8 @@
   "when": [
    0.1,
    "go punch"
-  ]
+  ],
+  "icon": "item:Living Essence"
  },
  "scenes": [
   {
@@ -261,5 +262,9 @@
    "#Gold",
    "#GoldFarm"
   ]
+ },
+ "backdrop": "/web/public/map/1448.webp",
+ "stage": {
+  "type": "coins"
  }
 }

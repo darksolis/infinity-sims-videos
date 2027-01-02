@@ -141,5 +141,23 @@
    "#Shaman",
    "#DPS"
   ]
+ },
+ "stage": {
+  "type": "emblem",
+  "img": "emblem:shaman",
+  "swap": [
+   {
+    "img": "spec:shaman-enhancement",
+    "at": "then enhancement"
+   },
+   {
+    "img": "spec:shaman-elemental",
+    "at": "elemental ten"
+   },
+   {
+    "img": "spec:shaman-enhancement",
+    "at": "so for"
+   }
+  ]
  }
 }
